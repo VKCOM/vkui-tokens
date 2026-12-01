@@ -5330,6 +5330,62 @@ exports[`snapshots > calendar theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -8869,6 +8925,26 @@ exports[`snapshots > calendar theme > should match pixelify theme snapshot 1`] =
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -11181,6 +11257,26 @@ exports[`snapshots > calendar theme > should match pseudo theme from CssVars 1`]
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -13492,6 +13588,26 @@ exports[`snapshots > calendar theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -19508,6 +19624,62 @@ exports[`snapshots > calendarDark theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -23047,6 +23219,26 @@ exports[`snapshots > calendarDark theme > should match pixelify theme snapshot 1
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -25359,6 +25551,26 @@ exports[`snapshots > calendarDark theme > should match pseudo theme from CssVars
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -27670,6 +27882,26 @@ exports[`snapshots > calendarDark theme > should match root theme snapshot 1`] =
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -33230,6 +33462,62 @@ exports[`snapshots > calls theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -35007,6 +35295,26 @@ exports[`snapshots > calls theme > should match pixelify theme snapshot 1`] = `
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -36601,6 +36909,26 @@ exports[`snapshots > calls theme > should match pseudo theme from CssVars 1`] = 
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -38194,6 +38522,26 @@ exports[`snapshots > calls theme > should match root theme snapshot 1`] = `
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -43674,6 +44022,62 @@ exports[`snapshots > cloud theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -46593,6 +46997,26 @@ exports[`snapshots > cloud theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -48681,6 +49105,26 @@ exports[`snapshots > cloud theme > should match pseudo theme from CssVars 1`] = 
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -50768,6 +51212,26 @@ exports[`snapshots > cloud theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -56482,6 +56946,62 @@ exports[`snapshots > cloudDark theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -59362,6 +59882,26 @@ exports[`snapshots > cloudDark theme > should match pixelify theme snapshot 1`] 
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -61411,6 +61951,26 @@ exports[`snapshots > cloudDark theme > should match pseudo theme from CssVars 1`
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -63459,6 +64019,26 @@ exports[`snapshots > cloudDark theme > should match root theme snapshot 1`] = `
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -82346,6 +82926,62 @@ exports[`snapshots > home theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -84210,6 +84846,26 @@ exports[`snapshots > home theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -85846,6 +86502,26 @@ exports[`snapshots > home theme > should match pseudo theme from CssVars 1`] = `
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -87481,6 +88157,26 @@ exports[`snapshots > home theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -92526,6 +93222,62 @@ exports[`snapshots > homeDark theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -94389,6 +95141,26 @@ exports[`snapshots > homeDark theme > should match pixelify theme snapshot 1`] =
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -96024,6 +96796,26 @@ exports[`snapshots > homeDark theme > should match pseudo theme from CssVars 1`]
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -97658,6 +98450,26 @@ exports[`snapshots > homeDark theme > should match root theme snapshot 1`] = `
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -179629,6 +180441,62 @@ exports[`snapshots > media theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -182132,6 +183000,26 @@ exports[`snapshots > media theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -184227,6 +185115,26 @@ exports[`snapshots > media theme > should match pseudo theme from CssVars 1`] = 
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -186321,6 +187229,26 @@ exports[`snapshots > media theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -192960,6 +193888,62 @@ exports[`snapshots > mediaDark theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -195463,6 +196447,26 @@ exports[`snapshots > mediaDark theme > should match pixelify theme snapshot 1`] 
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -197558,6 +198562,26 @@ exports[`snapshots > mediaDark theme > should match pseudo theme from CssVars 1`
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -199652,6 +200676,26 @@ exports[`snapshots > mediaDark theme > should match root theme snapshot 1`] = `
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -220865,6 +221909,62 @@ exports[`snapshots > mycom theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -223380,6 +224480,26 @@ exports[`snapshots > mycom theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -225478,6 +226598,26 @@ exports[`snapshots > mycom theme > should match pseudo theme from CssVars 1`] = 
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -227575,6 +228715,26 @@ exports[`snapshots > mycom theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -232841,6 +234001,62 @@ exports[`snapshots > octavius theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -237537,6 +238753,26 @@ exports[`snapshots > octavius theme > should match pixelify theme snapshot 1`] =
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -240205,6 +241441,26 @@ exports[`snapshots > octavius theme > should match pseudo theme from CssVars 1`]
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -242872,6 +244128,26 @@ exports[`snapshots > octavius theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -249041,6 +250317,62 @@ exports[`snapshots > octaviusCompact theme > should match cssVars snapshot 1`] =
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -253738,6 +255070,26 @@ exports[`snapshots > octaviusCompact theme > should match pixelify theme snapsho
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -256407,6 +257759,26 @@ exports[`snapshots > octaviusCompact theme > should match pseudo theme from CssV
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -259075,6 +260447,26 @@ exports[`snapshots > octaviusCompact theme > should match root theme snapshot 1`
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -265244,6 +266636,62 @@ exports[`snapshots > octaviusCompactDark theme > should match cssVars snapshot 1
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -269941,6 +271389,26 @@ exports[`snapshots > octaviusCompactDark theme > should match pixelify theme sna
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -272610,6 +274078,26 @@ exports[`snapshots > octaviusCompactDark theme > should match pseudo theme from 
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -275278,6 +276766,26 @@ exports[`snapshots > octaviusCompactDark theme > should match root theme snapsho
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -281443,6 +282951,62 @@ exports[`snapshots > octaviusDark theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -286139,6 +287703,26 @@ exports[`snapshots > octaviusDark theme > should match pixelify theme snapshot 1
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -288807,6 +290391,26 @@ exports[`snapshots > octaviusDark theme > should match pseudo theme from CssVars
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -291474,6 +293078,26 @@ exports[`snapshots > octaviusDark theme > should match root theme snapshot 1`] =
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -297591,6 +299215,62 @@ exports[`snapshots > octaviusVK theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -302270,6 +303950,26 @@ exports[`snapshots > octaviusVK theme > should match pixelify theme snapshot 1`]
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -304921,6 +306621,26 @@ exports[`snapshots > octaviusVK theme > should match pseudo theme from CssVars 1
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -307571,6 +309291,26 @@ exports[`snapshots > octaviusVK theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -313688,6 +315428,62 @@ exports[`snapshots > octaviusVKDark theme > should match cssVars snapshot 1`] = 
       "value": "var(--vkui--color_icon_wine--active, #842E30)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -318367,6 +320163,26 @@ exports[`snapshots > octaviusVKDark theme > should match pixelify theme snapshot
     "hover": "#7E2527",
     "active": "#842E30"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -321018,6 +322834,26 @@ exports[`snapshots > octaviusVKDark theme > should match pseudo theme from CssVa
     "hover": "var(--vkui--color_icon_wine--hover, #7E2527)",
     "active": "var(--vkui--color_icon_wine--active, #842E30)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -323668,6 +325504,26 @@ exports[`snapshots > octaviusVKDark theme > should match root theme snapshot 1`]
     "normal": "#791C1E",
     "hover": "#7E2527",
     "active": "#842E30"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -329833,6 +331689,62 @@ exports[`snapshots > octaviusWhite theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -334529,6 +336441,26 @@ exports[`snapshots > octaviusWhite theme > should match pixelify theme snapshot 
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -337197,6 +339129,26 @@ exports[`snapshots > octaviusWhite theme > should match pseudo theme from CssVar
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -339864,6 +341816,26 @@ exports[`snapshots > octaviusWhite theme > should match root theme snapshot 1`] 
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -346029,6 +348001,62 @@ exports[`snapshots > octaviusWhiteDark theme > should match cssVars snapshot 1`]
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -350725,6 +352753,26 @@ exports[`snapshots > octaviusWhiteDark theme > should match pixelify theme snaps
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -353393,6 +355441,26 @@ exports[`snapshots > octaviusWhiteDark theme > should match pseudo theme from Cs
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -356060,6 +358128,26 @@ exports[`snapshots > octaviusWhiteDark theme > should match root theme snapshot 
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -362475,6 +364563,62 @@ exports[`snapshots > otvet theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -364758,6 +366902,26 @@ exports[`snapshots > otvet theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -366588,6 +368752,26 @@ exports[`snapshots > otvet theme > should match pseudo theme from CssVars 1`] = 
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -368417,6 +370601,26 @@ exports[`snapshots > otvet theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -373957,6 +376161,62 @@ exports[`snapshots > otvetDark theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -376240,6 +378500,26 @@ exports[`snapshots > otvetDark theme > should match pixelify theme snapshot 1`] 
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -378070,6 +380350,26 @@ exports[`snapshots > otvetDark theme > should match pseudo theme from CssVars 1`
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -379899,6 +382199,26 @@ exports[`snapshots > otvetDark theme > should match root theme snapshot 1`] = `
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -385057,6 +387377,62 @@ exports[`snapshots > paradigmBase theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -386847,6 +389223,26 @@ exports[`snapshots > paradigmBase theme > should match pixelify theme snapshot 1
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -388454,6 +390850,26 @@ exports[`snapshots > paradigmBase theme > should match pseudo theme from CssVars
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -390060,6 +392476,26 @@ exports[`snapshots > paradigmBase theme > should match root theme snapshot 1`] =
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -395072,6 +397508,62 @@ exports[`snapshots > paradigmBaseDark theme > should match cssVars snapshot 1`] 
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -396863,6 +399355,26 @@ exports[`snapshots > paradigmBaseDark theme > should match pixelify theme snapsh
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -398471,6 +400983,26 @@ exports[`snapshots > paradigmBaseDark theme > should match pseudo theme from Css
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -400078,6 +402610,26 @@ exports[`snapshots > paradigmBaseDark theme > should match root theme snapshot 1
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -405218,6 +407770,62 @@ exports[`snapshots > paradigmTech theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -410152,6 +412760,26 @@ exports[`snapshots > paradigmTech theme > should match pixelify theme snapshot 1
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -412905,6 +415533,26 @@ exports[`snapshots > paradigmTech theme > should match pseudo theme from CssVars
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -415657,6 +418305,26 @@ exports[`snapshots > paradigmTech theme > should match root theme snapshot 1`] =
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -421907,6 +424575,62 @@ exports[`snapshots > paradigmTechDark theme > should match cssVars snapshot 1`] 
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -426841,6 +429565,26 @@ exports[`snapshots > paradigmTechDark theme > should match pixelify theme snapsh
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -429594,6 +432338,26 @@ exports[`snapshots > paradigmTechDark theme > should match pseudo theme from Css
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -432346,6 +435110,26 @@ exports[`snapshots > paradigmTechDark theme > should match root theme snapshot 1
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -439974,6 +442758,62 @@ exports[`snapshots > pharma theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -442491,6 +445331,26 @@ exports[`snapshots > pharma theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -444591,6 +447451,26 @@ exports[`snapshots > pharma theme > should match pseudo theme from CssVars 1`] =
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -446690,6 +449570,26 @@ exports[`snapshots > pharma theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -451892,6 +454792,62 @@ exports[`snapshots > portalUI theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -453951,6 +456907,26 @@ exports[`snapshots > portalUI theme > should match pixelify theme snapshot 1`] =
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -455665,6 +458641,26 @@ exports[`snapshots > portalUI theme > should match pseudo theme from CssVars 1`]
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -457378,6 +460374,26 @@ exports[`snapshots > portalUI theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -462540,6 +465556,62 @@ exports[`snapshots > portalUIDark theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -464598,6 +467670,26 @@ exports[`snapshots > portalUIDark theme > should match pixelify theme snapshot 1
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -466311,6 +469403,26 @@ exports[`snapshots > portalUIDark theme > should match pseudo theme from CssVars
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -468023,6 +471135,26 @@ exports[`snapshots > portalUIDark theme > should match root theme snapshot 1`] =
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -473873,6 +477005,62 @@ exports[`snapshots > promo theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -475939,6 +479127,26 @@ exports[`snapshots > promo theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -477786,6 +480994,26 @@ exports[`snapshots > promo theme > should match pseudo theme from CssVars 1`] = 
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -479632,6 +482860,26 @@ exports[`snapshots > promo theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -495612,6 +498860,62 @@ exports[`snapshots > search theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -497712,6 +501016,26 @@ exports[`snapshots > search theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -499575,6 +502899,26 @@ exports[`snapshots > search theme > should match pseudo theme from CssVars 1`] =
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -501437,6 +504781,26 @@ exports[`snapshots > search theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -506479,6 +509843,62 @@ exports[`snapshots > todo theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -508270,6 +511690,26 @@ exports[`snapshots > todo theme > should match pixelify theme snapshot 1`] = `
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -509878,6 +513318,26 @@ exports[`snapshots > todo theme > should match pseudo theme from CssVars 1`] = `
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -511485,6 +514945,26 @@ exports[`snapshots > todo theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -681324,6 +684804,62 @@ exports[`snapshots > widgets theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -683115,6 +686651,26 @@ exports[`snapshots > widgets theme > should match pixelify theme snapshot 1`] = 
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -684723,6 +688279,26 @@ exports[`snapshots > widgets theme > should match pseudo theme from CssVars 1`] 
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -686330,6 +689906,26 @@ exports[`snapshots > widgets theme > should match root theme snapshot 1`] = `
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -691342,6 +694938,62 @@ exports[`snapshots > widgetsDark theme > should match cssVars snapshot 1`] = `
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -693133,6 +696785,26 @@ exports[`snapshots > widgetsDark theme > should match pixelify theme snapshot 1`
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -694741,6 +698413,26 @@ exports[`snapshots > widgetsDark theme > should match pseudo theme from CssVars 
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -696348,6 +700040,26 @@ exports[`snapshots > widgetsDark theme > should match root theme snapshot 1`] = 
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -701484,6 +705196,62 @@ exports[`snapshots > workSpaceChats theme > should match cssVars snapshot 1`] = 
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -704017,6 +707785,26 @@ exports[`snapshots > workSpaceChats theme > should match pixelify theme snapshot
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -705908,6 +709696,26 @@ exports[`snapshots > workSpaceChats theme > should match pseudo theme from CssVa
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -707798,6 +711606,26 @@ exports[`snapshots > workSpaceChats theme > should match root theme snapshot 1`]
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -713189,6 +717017,62 @@ exports[`snapshots > workSpaceChatsDark theme > should match cssVars snapshot 1`
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -715722,6 +719606,26 @@ exports[`snapshots > workSpaceChatsDark theme > should match pixelify theme snap
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -717613,6 +721517,26 @@ exports[`snapshots > workSpaceChatsDark theme > should match pseudo theme from C
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -719503,6 +723427,26 @@ exports[`snapshots > workSpaceChatsDark theme > should match root theme snapshot
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -724938,6 +728882,62 @@ exports[`snapshots > workspaceAdmin theme > should match cssVars snapshot 1`] = 
       "value": "var(--vkui--color_icon_wine--active, #6F1B20)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -727387,6 +731387,26 @@ exports[`snapshots > workspaceAdmin theme > should match pixelify theme snapshot
     "hover": "#741C1F",
     "active": "#6F1B20"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#EB4F51",
@@ -729257,6 +733277,26 @@ exports[`snapshots > workspaceAdmin theme > should match pseudo theme from CssVa
     "hover": "var(--vkui--color_icon_wine--hover, #741C1F)",
     "active": "var(--vkui--color_icon_wine--active, #6F1B20)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #5D94EF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #EB565A)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #619AF7)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #5D94EF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #F5595B)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #EB565A)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #EB4F51)",
@@ -731126,6 +735166,26 @@ exports[`snapshots > workspaceAdmin theme > should match root theme snapshot 1`]
     "normal": "#791C1E",
     "hover": "#741C1F",
     "active": "#6F1B20"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#619AF7",
+    "active": "#5D94EF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -736526,6 +740586,62 @@ exports[`snapshots > workspaceAdminDark theme > should match cssVars snapshot 1`
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -738975,6 +743091,26 @@ exports[`snapshots > workspaceAdminDark theme > should match pixelify theme snap
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -740845,6 +744981,26 @@ exports[`snapshots > workspaceAdminDark theme > should match pseudo theme from C
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -742714,6 +746870,26 @@ exports[`snapshots > workspaceAdminDark theme > should match root theme snapshot
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",
@@ -747946,6 +752122,62 @@ exports[`snapshots > workspaceLandings theme > should match cssVars snapshot 1`]
       "value": "var(--vkui--color_icon_wine--active, #DD5A5C)"
     }
   },
+  "colorTextAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_accent_on_dark",
+      "value": "var(--vkui--color_text_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_accent_on_dark--hover",
+      "value": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_text_accent_on_dark--active",
+      "value": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorTextNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_text_negative_on_dark",
+      "value": "var(--vkui--color_text_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_text_negative_on_dark--hover",
+      "value": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_text_negative_on_dark--active",
+      "value": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+    }
+  },
+  "colorIconAccentOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_accent_on_dark",
+      "value": "var(--vkui--color_icon_accent_on_dark, #65A0FF)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_accent_on_dark--hover",
+      "value": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_accent_on_dark--active",
+      "value": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+    }
+  },
+  "colorIconNegativeOnDark": {
+    "normal": {
+      "name": "--vkui--color_icon_negative_on_dark",
+      "value": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--color_icon_negative_on_dark--hover",
+      "value": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--color_icon_negative_on_dark--active",
+      "value": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+    }
+  },
   "colorAvatarRed": {
     "normal": {
       "name": "--vkui--color_avatar_red",
@@ -749807,6 +754039,26 @@ exports[`snapshots > workspaceLandings theme > should match pixelify theme snaps
     "hover": "#DB5355",
     "active": "#DD5A5C"
   },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
   "colorAvatarRed": {
     "normal": "#F55252",
     "hover": "#F55959",
@@ -751440,6 +755692,26 @@ exports[`snapshots > workspaceLandings theme > should match pseudo theme from Cs
     "hover": "var(--vkui--color_icon_wine--hover, #DB5355)",
     "active": "var(--vkui--color_icon_wine--active, #DD5A5C)"
   },
+  "colorTextAccentOnDark": {
+    "normal": "var(--vkui--color_text_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_text_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_text_accent_on_dark--active, #71A8FF)"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "var(--vkui--color_text_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_text_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_text_negative_on_dark--active, #FF6969)"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "var(--vkui--color_icon_accent_on_dark, #65A0FF)",
+    "hover": "var(--vkui--color_icon_accent_on_dark--hover, #6BA4FF)",
+    "active": "var(--vkui--color_icon_accent_on_dark--active, #71A8FF)"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "var(--vkui--color_icon_negative_on_dark, #FF5C5C)",
+    "hover": "var(--vkui--color_icon_negative_on_dark--hover, #FF6363)",
+    "active": "var(--vkui--color_icon_negative_on_dark--active, #FF6969)"
+  },
   "colorAvatarRed": {
     "normal": "var(--vkui--color_avatar_red, #F55252)",
     "hover": "var(--vkui--color_avatar_red--hover, #F55959)",
@@ -753072,6 +757344,26 @@ exports[`snapshots > workspaceLandings theme > should match root theme snapshot 
     "normal": "#DA4C4E",
     "hover": "#DB5355",
     "active": "#DD5A5C"
+  },
+  "colorTextAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorTextNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "colorIconAccentOnDark": {
+    "normal": "#65A0FF",
+    "hover": "#6BA4FF",
+    "active": "#71A8FF"
+  },
+  "colorIconNegativeOnDark": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
   },
   "colorAvatarRed": {
     "normal": "#F55252",

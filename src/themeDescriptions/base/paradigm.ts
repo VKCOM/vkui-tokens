@@ -965,6 +965,12 @@ export const lightTheme: ParadigmThemeDescription = {
 		colorIconFreshGreen: '#0CAD6A',
 		colorIconWine: '#791C1E',
 
+		// Цвета текста и иконок на тёмных фонах
+		colorTextAccentOnDark: '#65A0FF',
+		colorTextNegativeOnDark: '#FF5C5C',
+		colorIconAccentOnDark: '#65A0FF',
+		colorIconNegativeOnDark: '#FF5C5C',
+
 		// Цвета аватаров
 		colorAvatarRed: '#F55252',
 		colorAvatarOrange: '#F68E42',
@@ -1318,6 +1324,12 @@ export const darkTheme: ParadigmThemeDescription = {
 		colorIconDeepGreen: '#019784',
 		colorIconFreshGreen: '#0CAD6A',
 		colorIconWine: '#DA4C4E',
+
+		// Цвета текста и иконок на тёмных фонах
+		colorTextAccentOnDark: '#65A0FF',
+		colorTextNegativeOnDark: '#FF5C5C',
+		colorIconAccentOnDark: '#65A0FF',
+		colorIconNegativeOnDark: '#FF5C5C',
 
 		// Цвета аватаров
 		colorAvatarRed: '#F55252',

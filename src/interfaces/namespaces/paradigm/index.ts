@@ -171,6 +171,31 @@ export interface LocalParadigmColorsDescriptionStruct {
 	colorIconFreshGreen: ColorDescription;
 	colorIconWine: ColorDescription;
 
+	// Цвета текста и иконок на тёмных фонах
+	/**
+	 * @desc Акцентный цвет текста на тёмных фонах. Одинаков в светлой и тёмной темах
+	 * @tags color, text, accent
+	 */
+	colorTextAccentOnDark: ColorDescription;
+
+	/**
+	 * @desc Негативный цвет текста на тёмных фонах. Одинаков в светлой и тёмной темах
+	 * @tags color, text, negative
+	 */
+	colorTextNegativeOnDark: ColorDescription;
+
+	/**
+	 * @desc Акцентный цвет иконок на тёмных фонах. Одинаков в светлой и тёмной темах
+	 * @tags color, icon, accent
+	 */
+	colorIconAccentOnDark: ColorDescription;
+
+	/**
+	 * @desc Негативный цвет иконок на тёмных фонах. Одинаков в светлой и тёмной темах
+	 * @tags color, icon, negative
+	 */
+	colorIconNegativeOnDark: ColorDescription;
+
 	// Цвета аватаров
 	colorAvatarRed: ColorDescription;
 	colorAvatarOrange: ColorDescription;
