@@ -34,7 +34,7 @@
     "csstype": "^3.2.4"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@rspack/cli": "^2.3.4",
     "@rspack/core": "^2.3.4",
     "@svgr/webpack": "^8.1.0",
