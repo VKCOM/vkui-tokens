@@ -705980,34 +705980,6 @@ exports[`snapshots > workSpaceChats theme > should match cssVars snapshot 1`] = 
       "value": "var(--vkui--color_media_overlay--active, rgba(0, 0, 0, 0.48))"
     }
   },
-  "colorBubbleTransparentHover": {
-    "normal": {
-      "name": "--vkui--color_bubble_transparent_hover",
-      "value": "var(--vkui--color_bubble_transparent_hover, rgba(0, 16, 61, 0.08))"
-    },
-    "hover": {
-      "name": "--vkui--color_bubble_transparent_hover--hover",
-      "value": "var(--vkui--color_bubble_transparent_hover--hover, rgba(0, 16, 61, 0.12))"
-    },
-    "active": {
-      "name": "--vkui--color_bubble_transparent_hover--active",
-      "value": "var(--vkui--color_bubble_transparent_hover--active, rgba(0, 16, 61, 0.16))"
-    }
-  },
-  "colorBubbleTransparentActive": {
-    "normal": {
-      "name": "--vkui--color_bubble_transparent_active",
-      "value": "var(--vkui--color_bubble_transparent_active, rgba(0, 16, 61, 0.12))"
-    },
-    "hover": {
-      "name": "--vkui--color_bubble_transparent_active--hover",
-      "value": "var(--vkui--color_bubble_transparent_active--hover, rgba(0, 16, 61, 0.16))"
-    },
-    "active": {
-      "name": "--vkui--color_bubble_transparent_active--active",
-      "value": "var(--vkui--color_bubble_transparent_active--active, rgba(0, 16, 61, 0.2))"
-    }
-  },
   "colorAvatarTextRed": {
     "normal": {
       "name": "--vkui--color_avatar_text_red",
@@ -706230,6 +706202,734 @@ exports[`snapshots > workSpaceChats theme > should match cssVars snapshot 1`] = 
     "active": {
       "name": "--vkui--color_avatar_text_pink--active",
       "value": "var(--vkui--color_avatar_text_pink--active, #B2315A)"
+    }
+  },
+  "chatColorTextMediumAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_text_medium_alpha",
+      "value": "var(--vkui--chat_color_text_medium_alpha, rgba(17, 35, 55, 0.56))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_text_medium_alpha--hover",
+      "value": "var(--vkui--chat_color_text_medium_alpha--hover, rgba(17, 35, 55, 0.6))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_text_medium_alpha--active",
+      "value": "var(--vkui--chat_color_text_medium_alpha--active, rgba(17, 35, 55, 0.64))"
+    }
+  },
+  "chatColorIconNotificationNeutralAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_icon_notification_neutral_alpha",
+      "value": "var(--vkui--chat_color_icon_notification_neutral_alpha, rgba(67, 83, 103, 0.28))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_icon_notification_neutral_alpha--hover",
+      "value": "var(--vkui--chat_color_icon_notification_neutral_alpha--hover, rgba(67, 83, 103, 0.32))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_icon_notification_neutral_alpha--active",
+      "value": "var(--vkui--chat_color_icon_notification_neutral_alpha--active, rgba(67, 83, 103, 0.36))"
+    }
+  },
+  "chatColorIconNotificationRed": {
+    "normal": {
+      "name": "--vkui--chat_color_icon_notification_red",
+      "value": "var(--vkui--chat_color_icon_notification_red, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_icon_notification_red--hover",
+      "value": "var(--vkui--chat_color_icon_notification_red--hover, #F5595B)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_icon_notification_red--active",
+      "value": "var(--vkui--chat_color_icon_notification_red--active, #EB565A)"
+    }
+  },
+  "chatColorIconNotificationAccent": {
+    "normal": {
+      "name": "--vkui--chat_color_icon_notification_accent",
+      "value": "var(--vkui--chat_color_icon_notification_accent, #0077FF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_icon_notification_accent--hover",
+      "value": "var(--vkui--chat_color_icon_notification_accent--hover, #0073F7)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_icon_notification_accent--active",
+      "value": "var(--vkui--chat_color_icon_notification_accent--active, #006FEF)"
+    }
+  },
+  "chatColorBubbleBackgroundAccent": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_background_accent",
+      "value": "var(--vkui--chat_color_bubble_background_accent, #D2E5FB)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_background_accent--hover",
+      "value": "var(--vkui--chat_color_bubble_background_accent--hover, #CADCF3)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_background_accent--active",
+      "value": "var(--vkui--chat_color_bubble_background_accent--active, #C1D4EC)"
+    }
+  },
+  "chatColorBubbleBackgroundNeutral": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_background_neutral",
+      "value": "var(--vkui--chat_color_bubble_background_neutral, #FFFFFF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_background_neutral--hover",
+      "value": "var(--vkui--chat_color_bubble_background_neutral--hover, #F5F5F7)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_background_neutral--active",
+      "value": "var(--vkui--chat_color_bubble_background_neutral--active, #EBECEF)"
+    }
+  },
+  "chatColorBubbleHighlightAccentAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_alpha",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_alpha, rgba(0, 119, 255, 0.16))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_alpha--hover",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_alpha--hover, rgba(0, 119, 255, 0.2))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_alpha--active",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_alpha--active, rgba(0, 119, 255, 0.24))"
+    }
+  },
+  "chatColorBubbleHighlightAccentThemedAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_themed_alpha",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha, rgba(0, 119, 255, 0.24))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_themed_alpha--hover",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha--hover, rgba(0, 119, 255, 0.28))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_themed_alpha--active",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha--active, rgba(0, 119, 255, 0.32))"
+    }
+  },
+  "chatColorBubbleTextRed": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_red",
+      "value": "var(--vkui--chat_color_bubble_text_red, #C43131)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_red--hover",
+      "value": "var(--vkui--chat_color_bubble_text_red--hover, #BC3031)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_red--active",
+      "value": "var(--vkui--chat_color_bubble_text_red--active, #B42E32)"
+    }
+  },
+  "chatColorBubbleTextOrange": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_orange",
+      "value": "var(--vkui--chat_color_bubble_text_orange, #C84900)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_orange--hover",
+      "value": "var(--vkui--chat_color_bubble_text_orange--hover, #C04702)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_orange--active",
+      "value": "var(--vkui--chat_color_bubble_text_orange--active, #B84405)"
+    }
+  },
+  "chatColorBubbleTextPeach": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_peach",
+      "value": "var(--vkui--chat_color_bubble_text_peach, #BE6116)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_peach--hover",
+      "value": "var(--vkui--chat_color_bubble_text_peach--hover, #B65E18)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_peach--active",
+      "value": "var(--vkui--chat_color_bubble_text_peach--active, #AF5B19)"
+    }
+  },
+  "chatColorBubbleTextYellow": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_yellow",
+      "value": "var(--vkui--chat_color_bubble_text_yellow, #987202)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_yellow--hover",
+      "value": "var(--vkui--chat_color_bubble_text_yellow--hover, #926E04)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_yellow--active",
+      "value": "var(--vkui--chat_color_bubble_text_yellow--active, #8C6A07)"
+    }
+  },
+  "chatColorBubbleTextLime": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_lime",
+      "value": "var(--vkui--chat_color_bubble_text_lime, #5B841D)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_lime--hover",
+      "value": "var(--vkui--chat_color_bubble_text_lime--hover, #577F1E)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_lime--active",
+      "value": "var(--vkui--chat_color_bubble_text_lime--active, #547B20)"
+    }
+  },
+  "chatColorBubbleTextGreen": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_green",
+      "value": "var(--vkui--chat_color_bubble_text_green, #1C8022)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_green--hover",
+      "value": "var(--vkui--chat_color_bubble_text_green--hover, #1B7C23)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_green--active",
+      "value": "var(--vkui--chat_color_bubble_text_green--active, #1A7724)"
+    }
+  },
+  "chatColorBubbleTextCyan": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_cyan",
+      "value": "var(--vkui--chat_color_bubble_text_cyan, #097F94)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_cyan--hover",
+      "value": "var(--vkui--chat_color_bubble_text_cyan--hover, #097B91)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_cyan--active",
+      "value": "var(--vkui--chat_color_bubble_text_cyan--active, #08768D)"
+    }
+  },
+  "chatColorBubbleTextMint": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_mint",
+      "value": "var(--vkui--chat_color_bubble_text_mint, #1E7D70)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_mint--hover",
+      "value": "var(--vkui--chat_color_bubble_text_mint--hover, #1D796E)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_mint--active",
+      "value": "var(--vkui--chat_color_bubble_text_mint--active, #1C746C)"
+    }
+  },
+  "chatColorBubbleTextSeagreen": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_seagreen",
+      "value": "var(--vkui--chat_color_bubble_text_seagreen, #0F815B)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_seagreen--hover",
+      "value": "var(--vkui--chat_color_bubble_text_seagreen--hover, #0E7C5A)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_seagreen--active",
+      "value": "var(--vkui--chat_color_bubble_text_seagreen--active, #0E7859)"
+    }
+  },
+  "chatColorBubbleTextSky": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_sky",
+      "value": "var(--vkui--chat_color_bubble_text_sky, #2B6D94)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_sky--hover",
+      "value": "var(--vkui--chat_color_bubble_text_sky--hover, #296991)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_sky--active",
+      "value": "var(--vkui--chat_color_bubble_text_sky--active, #28668D)"
+    }
+  },
+  "chatColorBubbleTextBlue": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_blue",
+      "value": "var(--vkui--chat_color_bubble_text_blue, #205EC2)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_blue--hover",
+      "value": "var(--vkui--chat_color_bubble_text_blue--hover, #1F5BBD)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_blue--active",
+      "value": "var(--vkui--chat_color_bubble_text_blue--active, #1D58B7)"
+    }
+  },
+  "chatColorBubbleTextIndigo": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_indigo",
+      "value": "var(--vkui--chat_color_bubble_text_indigo, #4C47C8)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_indigo--hover",
+      "value": "var(--vkui--chat_color_bubble_text_indigo--hover, #4945C2)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_indigo--active",
+      "value": "var(--vkui--chat_color_bubble_text_indigo--active, #4643BD)"
+    }
+  },
+  "chatColorBubbleTextViolet": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_violet",
+      "value": "var(--vkui--chat_color_bubble_text_violet, #7042AC)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_violet--hover",
+      "value": "var(--vkui--chat_color_bubble_text_violet--hover, #6C40A8)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_violet--active",
+      "value": "var(--vkui--chat_color_bubble_text_violet--active, #673EA3)"
+    }
+  },
+  "chatColorBubbleTextLavender": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_lavender",
+      "value": "var(--vkui--chat_color_bubble_text_lavender, #6D5292)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_lavender--hover",
+      "value": "var(--vkui--chat_color_bubble_text_lavender--hover, #694F8F)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_lavender--active",
+      "value": "var(--vkui--chat_color_bubble_text_lavender--active, #644D8B)"
+    }
+  },
+  "chatColorBubbleTextCoral": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_coral",
+      "value": "var(--vkui--chat_color_bubble_text_coral, #A53848)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_coral--hover",
+      "value": "var(--vkui--chat_color_bubble_text_coral--hover, #9E3648)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_coral--active",
+      "value": "var(--vkui--chat_color_bubble_text_coral--active, #983547)"
+    }
+  },
+  "chatColorBubbleTextPink": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_pink",
+      "value": "var(--vkui--chat_color_bubble_text_pink, #A22A60)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_pink--hover",
+      "value": "var(--vkui--chat_color_bubble_text_pink--hover, #9C295F)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_pink--active",
+      "value": "var(--vkui--chat_color_bubble_text_pink--active, #95285D)"
+    }
+  },
+  "chatColorOtherTertiaryAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_tertiary_alpha",
+      "value": "var(--vkui--chat_color_other_tertiary_alpha, rgba(0, 16, 61, 0.03))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_tertiary_alpha--hover",
+      "value": "var(--vkui--chat_color_other_tertiary_alpha--hover, rgba(0, 16, 61, 0.06))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_tertiary_alpha--active",
+      "value": "var(--vkui--chat_color_other_tertiary_alpha--active, rgba(0, 16, 61, 0.08))"
+    }
+  },
+  "chatColorOtherPullBackgroundAccentAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_pull_background_accent_alpha",
+      "value": "var(--vkui--chat_color_other_pull_background_accent_alpha, rgba(0, 119, 255, 0.06))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_pull_background_accent_alpha--hover",
+      "value": "var(--vkui--chat_color_other_pull_background_accent_alpha--hover, rgba(0, 119, 255, 0.1))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_pull_background_accent_alpha--active",
+      "value": "var(--vkui--chat_color_other_pull_background_accent_alpha--active, rgba(0, 119, 255, 0.14))"
+    }
+  },
+  "chatColorOtherPullProgressAccentAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_pull_progress_accent_alpha",
+      "value": "var(--vkui--chat_color_other_pull_progress_accent_alpha, rgba(0, 119, 255, 0.08))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_pull_progress_accent_alpha--hover",
+      "value": "var(--vkui--chat_color_other_pull_progress_accent_alpha--hover, rgba(0, 119, 255, 0.12))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_pull_progress_accent_alpha--active",
+      "value": "var(--vkui--chat_color_other_pull_progress_accent_alpha--active, rgba(0, 119, 255, 0.16))"
+    }
+  },
+  "chatColorOtherBackgroundBlurAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_background_blur_alpha",
+      "value": "var(--vkui--chat_color_other_background_blur_alpha, rgba(255, 255, 255, 0.01))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_background_blur_alpha--hover",
+      "value": "var(--vkui--chat_color_other_background_blur_alpha--hover, rgba(255, 255, 255, 0.05))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_background_blur_alpha--active",
+      "value": "var(--vkui--chat_color_other_background_blur_alpha--active, rgba(255, 255, 255, 0.09))"
+    }
+  },
+  "chatColorOtherBackgroundMediaAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_background_media_alpha",
+      "value": "var(--vkui--chat_color_other_background_media_alpha, rgba(0, 16, 61, 0.12))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_background_media_alpha--hover",
+      "value": "var(--vkui--chat_color_other_background_media_alpha--hover, rgba(0, 16, 61, 0.16))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_background_media_alpha--active",
+      "value": "var(--vkui--chat_color_other_background_media_alpha--active, rgba(0, 16, 61, 0.2))"
+    }
+  },
+  "chatColorOtherHighlight": {
+    "normal": {
+      "name": "--vkui--chat_color_other_highlight",
+      "value": "var(--vkui--chat_color_other_highlight, #FFF1AD)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_highlight--hover",
+      "value": "var(--vkui--chat_color_other_highlight--hover, #F5E8A9)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_highlight--active",
+      "value": "var(--vkui--chat_color_other_highlight--active, #EBDFA4)"
+    }
+  },
+  "chatColorOtherThreadsBackgroundAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_threads_background_alpha",
+      "value": "var(--vkui--chat_color_other_threads_background_alpha, rgba(17, 35, 55, 0.03))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_threads_background_alpha--hover",
+      "value": "var(--vkui--chat_color_other_threads_background_alpha--hover, rgba(17, 35, 55, 0.07))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_threads_background_alpha--active",
+      "value": "var(--vkui--chat_color_other_threads_background_alpha--active, rgba(17, 35, 55, 0.11))"
+    }
+  },
+  "chatColorViewerOverlay": {
+    "normal": {
+      "name": "--vkui--chat_color_viewer_overlay",
+      "value": "var(--vkui--chat_color_viewer_overlay, rgba(25, 25, 26, 0.9))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_viewer_overlay--hover",
+      "value": "var(--vkui--chat_color_viewer_overlay--hover, rgba(25, 25, 26, 0.9400000000000001))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_viewer_overlay--active",
+      "value": "var(--vkui--chat_color_viewer_overlay--active, rgba(25, 25, 26, 0.98))"
+    }
+  },
+  "chatColorMediaOverlay": {
+    "normal": {
+      "name": "--vkui--chat_color_media_overlay",
+      "value": "var(--vkui--chat_color_media_overlay, rgba(0, 0, 0, 0.4))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_media_overlay--hover",
+      "value": "var(--vkui--chat_color_media_overlay--hover, rgba(0, 0, 0, 0.44))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_media_overlay--active",
+      "value": "var(--vkui--chat_color_media_overlay--active, rgba(0, 0, 0, 0.48))"
+    }
+  },
+  "chatColorBubbleTransparent": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_transparent",
+      "value": "var(--vkui--chat_color_bubble_transparent, transparent)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_transparent--hover",
+      "value": "var(--vkui--chat_color_bubble_transparent--hover, rgba(0, 16, 61, 0.08))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_transparent--active",
+      "value": "var(--vkui--chat_color_bubble_transparent--active, rgba(0, 16, 61, 0.12))"
+    }
+  },
+  "colorBubbleTransparentHover": {
+    "normal": {
+      "name": "--vkui--color_bubble_transparent_hover",
+      "value": "var(--vkui--color_bubble_transparent_hover, rgba(0, 16, 61, 0.08))"
+    },
+    "hover": {
+      "name": "--vkui--color_bubble_transparent_hover--hover",
+      "value": "var(--vkui--color_bubble_transparent_hover--hover, rgba(0, 16, 61, 0.12))"
+    },
+    "active": {
+      "name": "--vkui--color_bubble_transparent_hover--active",
+      "value": "var(--vkui--color_bubble_transparent_hover--active, rgba(0, 16, 61, 0.16))"
+    }
+  },
+  "colorBubbleTransparentActive": {
+    "normal": {
+      "name": "--vkui--color_bubble_transparent_active",
+      "value": "var(--vkui--color_bubble_transparent_active, rgba(0, 16, 61, 0.12))"
+    },
+    "hover": {
+      "name": "--vkui--color_bubble_transparent_active--hover",
+      "value": "var(--vkui--color_bubble_transparent_active--hover, rgba(0, 16, 61, 0.16))"
+    },
+    "active": {
+      "name": "--vkui--color_bubble_transparent_active--active",
+      "value": "var(--vkui--color_bubble_transparent_active--active, rgba(0, 16, 61, 0.2))"
+    }
+  },
+  "chatColorAvatarTextRed": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_red",
+      "value": "var(--vkui--chat_color_avatar_text_red, #FFE4E0)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_red--hover",
+      "value": "var(--vkui--chat_color_avatar_text_red--hover, #F5DCD9)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_red--active",
+      "value": "var(--vkui--chat_color_avatar_text_red--active, #EBD3D3)"
+    }
+  },
+  "chatColorAvatarTextOrange": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_orange",
+      "value": "var(--vkui--chat_color_avatar_text_orange, #FFF0E5)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_orange--hover",
+      "value": "var(--vkui--chat_color_avatar_text_orange--hover, #F5E7DE)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_orange--active",
+      "value": "var(--vkui--chat_color_avatar_text_orange--active, #EBDED8)"
+    }
+  },
+  "chatColorAvatarTextPeach": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_peach",
+      "value": "var(--vkui--chat_color_avatar_text_peach, #C25B21)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_peach--hover",
+      "value": "var(--vkui--chat_color_avatar_text_peach--hover, #BA5822)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_peach--active",
+      "value": "var(--vkui--chat_color_avatar_text_peach--active, #B25523)"
+    }
+  },
+  "chatColorAvatarTextYellow": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_yellow",
+      "value": "var(--vkui--chat_color_avatar_text_yellow, #C76722)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_yellow--hover",
+      "value": "var(--vkui--chat_color_avatar_text_yellow--hover, #BF6423)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_yellow--active",
+      "value": "var(--vkui--chat_color_avatar_text_yellow--active, #B76024)"
+    }
+  },
+  "chatColorAvatarTextLime": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_lime",
+      "value": "var(--vkui--chat_color_avatar_text_lime, #2A9231)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_lime--hover",
+      "value": "var(--vkui--chat_color_avatar_text_lime--hover, #288D31)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_lime--active",
+      "value": "var(--vkui--chat_color_avatar_text_lime--active, #278832)"
+    }
+  },
+  "chatColorAvatarTextGreen": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_green",
+      "value": "var(--vkui--chat_color_avatar_text_green, #ECFEDF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_green--hover",
+      "value": "var(--vkui--chat_color_avatar_text_green--hover, #E3F4D9)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_green--active",
+      "value": "var(--vkui--chat_color_avatar_text_green--active, #D9EBD2)"
+    }
+  },
+  "chatColorAvatarTextCyan": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_cyan",
+      "value": "var(--vkui--chat_color_avatar_text_cyan, #F0FDFF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_cyan--hover",
+      "value": "var(--vkui--chat_color_avatar_text_cyan--hover, #E6F4F7)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_cyan--active",
+      "value": "var(--vkui--chat_color_avatar_text_cyan--active, #DDEAEF)"
+    }
+  },
+  "chatColorAvatarTextMint": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_mint",
+      "value": "var(--vkui--chat_color_avatar_text_mint, #189686)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_mint--hover",
+      "value": "var(--vkui--chat_color_avatar_text_mint--hover, #179183)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_mint--active",
+      "value": "var(--vkui--chat_color_avatar_text_mint--active, #168B80)"
+    }
+  },
+  "chatColorAvatarTextSeagreen": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_seagreen",
+      "value": "var(--vkui--chat_color_avatar_text_seagreen, #EBFFF8)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_seagreen--hover",
+      "value": "var(--vkui--chat_color_avatar_text_seagreen--hover, #E2F5F1)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_seagreen--active",
+      "value": "var(--vkui--chat_color_avatar_text_seagreen--active, #D8ECE9)"
+    }
+  },
+  "chatColorAvatarTextSky": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_sky",
+      "value": "var(--vkui--chat_color_avatar_text_sky, #0088D6)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_sky--hover",
+      "value": "var(--vkui--chat_color_avatar_text_sky--hover, #0083D0)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_sky--active",
+      "value": "var(--vkui--chat_color_avatar_text_sky--active, #007ECA)"
+    }
+  },
+  "chatColorAvatarTextBlue": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_blue",
+      "value": "var(--vkui--chat_color_avatar_text_blue, #E0ECFF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_blue--hover",
+      "value": "var(--vkui--chat_color_avatar_text_blue--hover, #D7E3F7)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_blue--active",
+      "value": "var(--vkui--chat_color_avatar_text_blue--active, #CEDAEF)"
+    }
+  },
+  "chatColorAvatarTextIndigo": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_indigo",
+      "value": "var(--vkui--chat_color_avatar_text_indigo, #E6E5FF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_indigo--hover",
+      "value": "var(--vkui--chat_color_avatar_text_indigo--hover, #DDDCF7)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_indigo--active",
+      "value": "var(--vkui--chat_color_avatar_text_indigo--active, #D4D4EF)"
+    }
+  },
+  "chatColorAvatarTextViolet": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_violet",
+      "value": "var(--vkui--chat_color_avatar_text_violet, #F2EAFE)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_violet--hover",
+      "value": "var(--vkui--chat_color_avatar_text_violet--hover, #E8E1F6)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_violet--active",
+      "value": "var(--vkui--chat_color_avatar_text_violet--active, #DFD9EF)"
+    }
+  },
+  "chatColorAvatarTextLavender": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_lavender",
+      "value": "var(--vkui--chat_color_avatar_text_lavender, #874DD6)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_lavender--hover",
+      "value": "var(--vkui--chat_color_avatar_text_lavender--hover, #824BD0)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_lavender--active",
+      "value": "var(--vkui--chat_color_avatar_text_lavender--active, #7C48CA)"
+    }
+  },
+  "chatColorAvatarTextCoral": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_coral",
+      "value": "var(--vkui--chat_color_avatar_text_coral, #CD3D50)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_coral--hover",
+      "value": "var(--vkui--chat_color_avatar_text_coral--hover, #C53B4F)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_coral--active",
+      "value": "var(--vkui--chat_color_avatar_text_coral--active, #BD394E)"
+    }
+  },
+  "chatColorAvatarTextPink": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_pink",
+      "value": "var(--vkui--chat_color_avatar_text_pink, #C2345C)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_pink--hover",
+      "value": "var(--vkui--chat_color_avatar_text_pink--hover, #BA335B)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_pink--active",
+      "value": "var(--vkui--chat_color_avatar_text_pink--active, #B2315A)"
     }
   },
   "widthTouch": {
@@ -708065,16 +708765,6 @@ exports[`snapshots > workSpaceChats theme > should match pixelify theme snapshot
     "hover": "rgba(0, 0, 0, 0.44)",
     "active": "rgba(0, 0, 0, 0.48)"
   },
-  "colorBubbleTransparentHover": {
-    "normal": "rgba(0, 16, 61, 0.08)",
-    "hover": "rgba(0, 16, 61, 0.12)",
-    "active": "rgba(0, 16, 61, 0.16)"
-  },
-  "colorBubbleTransparentActive": {
-    "normal": "rgba(0, 16, 61, 0.12)",
-    "hover": "rgba(0, 16, 61, 0.16)",
-    "active": "rgba(0, 16, 61, 0.2)"
-  },
   "colorAvatarTextRed": {
     "normal": "#FFE4E0",
     "hover": "#F5DCD9",
@@ -708151,6 +708841,266 @@ exports[`snapshots > workSpaceChats theme > should match pixelify theme snapshot
     "active": "#BD394E"
   },
   "colorAvatarTextPink": {
+    "normal": "#C2345C",
+    "hover": "#BA335B",
+    "active": "#B2315A"
+  },
+  "chatColorTextMediumAlpha": {
+    "normal": "rgba(17, 35, 55, 0.56)",
+    "hover": "rgba(17, 35, 55, 0.6)",
+    "active": "rgba(17, 35, 55, 0.64)"
+  },
+  "chatColorIconNotificationNeutralAlpha": {
+    "normal": "rgba(67, 83, 103, 0.28)",
+    "hover": "rgba(67, 83, 103, 0.32)",
+    "active": "rgba(67, 83, 103, 0.36)"
+  },
+  "chatColorIconNotificationRed": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "chatColorIconNotificationAccent": {
+    "normal": "#0077FF",
+    "hover": "#0073F7",
+    "active": "#006FEF"
+  },
+  "chatColorBubbleBackgroundAccent": {
+    "normal": "#D2E5FB",
+    "hover": "#CADCF3",
+    "active": "#C1D4EC"
+  },
+  "chatColorBubbleBackgroundNeutral": {
+    "normal": "#FFFFFF",
+    "hover": "#F5F5F7",
+    "active": "#EBECEF"
+  },
+  "chatColorBubbleHighlightAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.16)",
+    "hover": "rgba(0, 119, 255, 0.2)",
+    "active": "rgba(0, 119, 255, 0.24)"
+  },
+  "chatColorBubbleHighlightAccentThemedAlpha": {
+    "normal": "rgba(0, 119, 255, 0.24)",
+    "hover": "rgba(0, 119, 255, 0.28)",
+    "active": "rgba(0, 119, 255, 0.32)"
+  },
+  "chatColorBubbleTextRed": {
+    "normal": "#C43131",
+    "hover": "#BC3031",
+    "active": "#B42E32"
+  },
+  "chatColorBubbleTextOrange": {
+    "normal": "#C84900",
+    "hover": "#C04702",
+    "active": "#B84405"
+  },
+  "chatColorBubbleTextPeach": {
+    "normal": "#BE6116",
+    "hover": "#B65E18",
+    "active": "#AF5B19"
+  },
+  "chatColorBubbleTextYellow": {
+    "normal": "#987202",
+    "hover": "#926E04",
+    "active": "#8C6A07"
+  },
+  "chatColorBubbleTextLime": {
+    "normal": "#5B841D",
+    "hover": "#577F1E",
+    "active": "#547B20"
+  },
+  "chatColorBubbleTextGreen": {
+    "normal": "#1C8022",
+    "hover": "#1B7C23",
+    "active": "#1A7724"
+  },
+  "chatColorBubbleTextCyan": {
+    "normal": "#097F94",
+    "hover": "#097B91",
+    "active": "#08768D"
+  },
+  "chatColorBubbleTextMint": {
+    "normal": "#1E7D70",
+    "hover": "#1D796E",
+    "active": "#1C746C"
+  },
+  "chatColorBubbleTextSeagreen": {
+    "normal": "#0F815B",
+    "hover": "#0E7C5A",
+    "active": "#0E7859"
+  },
+  "chatColorBubbleTextSky": {
+    "normal": "#2B6D94",
+    "hover": "#296991",
+    "active": "#28668D"
+  },
+  "chatColorBubbleTextBlue": {
+    "normal": "#205EC2",
+    "hover": "#1F5BBD",
+    "active": "#1D58B7"
+  },
+  "chatColorBubbleTextIndigo": {
+    "normal": "#4C47C8",
+    "hover": "#4945C2",
+    "active": "#4643BD"
+  },
+  "chatColorBubbleTextViolet": {
+    "normal": "#7042AC",
+    "hover": "#6C40A8",
+    "active": "#673EA3"
+  },
+  "chatColorBubbleTextLavender": {
+    "normal": "#6D5292",
+    "hover": "#694F8F",
+    "active": "#644D8B"
+  },
+  "chatColorBubbleTextCoral": {
+    "normal": "#A53848",
+    "hover": "#9E3648",
+    "active": "#983547"
+  },
+  "chatColorBubbleTextPink": {
+    "normal": "#A22A60",
+    "hover": "#9C295F",
+    "active": "#95285D"
+  },
+  "chatColorOtherTertiaryAlpha": {
+    "normal": "rgba(0, 16, 61, 0.03)",
+    "hover": "rgba(0, 16, 61, 0.06)",
+    "active": "rgba(0, 16, 61, 0.08)"
+  },
+  "chatColorOtherPullBackgroundAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.06)",
+    "hover": "rgba(0, 119, 255, 0.1)",
+    "active": "rgba(0, 119, 255, 0.14)"
+  },
+  "chatColorOtherPullProgressAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.08)",
+    "hover": "rgba(0, 119, 255, 0.12)",
+    "active": "rgba(0, 119, 255, 0.16)"
+  },
+  "chatColorOtherBackgroundBlurAlpha": {
+    "normal": "rgba(255, 255, 255, 0.01)",
+    "hover": "rgba(255, 255, 255, 0.05)",
+    "active": "rgba(255, 255, 255, 0.09)"
+  },
+  "chatColorOtherBackgroundMediaAlpha": {
+    "normal": "rgba(0, 16, 61, 0.12)",
+    "hover": "rgba(0, 16, 61, 0.16)",
+    "active": "rgba(0, 16, 61, 0.2)"
+  },
+  "chatColorOtherHighlight": {
+    "normal": "#FFF1AD",
+    "hover": "#F5E8A9",
+    "active": "#EBDFA4"
+  },
+  "chatColorOtherThreadsBackgroundAlpha": {
+    "normal": "rgba(17, 35, 55, 0.03)",
+    "hover": "rgba(17, 35, 55, 0.07)",
+    "active": "rgba(17, 35, 55, 0.11)"
+  },
+  "chatColorViewerOverlay": {
+    "normal": "rgba(25, 25, 26, 0.9)",
+    "hover": "rgba(25, 25, 26, 0.9400000000000001)",
+    "active": "rgba(25, 25, 26, 0.98)"
+  },
+  "chatColorMediaOverlay": {
+    "normal": "rgba(0, 0, 0, 0.4)",
+    "hover": "rgba(0, 0, 0, 0.44)",
+    "active": "rgba(0, 0, 0, 0.48)"
+  },
+  "chatColorBubbleTransparent": {
+    "normal": "transparent",
+    "hover": "rgba(0, 16, 61, 0.08)",
+    "active": "rgba(0, 16, 61, 0.12)"
+  },
+  "colorBubbleTransparentHover": {
+    "normal": "rgba(0, 16, 61, 0.08)",
+    "hover": "rgba(0, 16, 61, 0.12)",
+    "active": "rgba(0, 16, 61, 0.16)"
+  },
+  "colorBubbleTransparentActive": {
+    "normal": "rgba(0, 16, 61, 0.12)",
+    "hover": "rgba(0, 16, 61, 0.16)",
+    "active": "rgba(0, 16, 61, 0.2)"
+  },
+  "chatColorAvatarTextRed": {
+    "normal": "#FFE4E0",
+    "hover": "#F5DCD9",
+    "active": "#EBD3D3"
+  },
+  "chatColorAvatarTextOrange": {
+    "normal": "#FFF0E5",
+    "hover": "#F5E7DE",
+    "active": "#EBDED8"
+  },
+  "chatColorAvatarTextPeach": {
+    "normal": "#C25B21",
+    "hover": "#BA5822",
+    "active": "#B25523"
+  },
+  "chatColorAvatarTextYellow": {
+    "normal": "#C76722",
+    "hover": "#BF6423",
+    "active": "#B76024"
+  },
+  "chatColorAvatarTextLime": {
+    "normal": "#2A9231",
+    "hover": "#288D31",
+    "active": "#278832"
+  },
+  "chatColorAvatarTextGreen": {
+    "normal": "#ECFEDF",
+    "hover": "#E3F4D9",
+    "active": "#D9EBD2"
+  },
+  "chatColorAvatarTextCyan": {
+    "normal": "#F0FDFF",
+    "hover": "#E6F4F7",
+    "active": "#DDEAEF"
+  },
+  "chatColorAvatarTextMint": {
+    "normal": "#189686",
+    "hover": "#179183",
+    "active": "#168B80"
+  },
+  "chatColorAvatarTextSeagreen": {
+    "normal": "#EBFFF8",
+    "hover": "#E2F5F1",
+    "active": "#D8ECE9"
+  },
+  "chatColorAvatarTextSky": {
+    "normal": "#0088D6",
+    "hover": "#0083D0",
+    "active": "#007ECA"
+  },
+  "chatColorAvatarTextBlue": {
+    "normal": "#E0ECFF",
+    "hover": "#D7E3F7",
+    "active": "#CEDAEF"
+  },
+  "chatColorAvatarTextIndigo": {
+    "normal": "#E6E5FF",
+    "hover": "#DDDCF7",
+    "active": "#D4D4EF"
+  },
+  "chatColorAvatarTextViolet": {
+    "normal": "#F2EAFE",
+    "hover": "#E8E1F6",
+    "active": "#DFD9EF"
+  },
+  "chatColorAvatarTextLavender": {
+    "normal": "#874DD6",
+    "hover": "#824BD0",
+    "active": "#7C48CA"
+  },
+  "chatColorAvatarTextCoral": {
+    "normal": "#CD3D50",
+    "hover": "#C53B4F",
+    "active": "#BD394E"
+  },
+  "chatColorAvatarTextPink": {
     "normal": "#C2345C",
     "hover": "#BA335B",
     "active": "#B2315A"
@@ -709976,16 +710926,6 @@ exports[`snapshots > workSpaceChats theme > should match pseudo theme from CssVa
     "hover": "var(--vkui--color_media_overlay--hover, rgba(0, 0, 0, 0.44))",
     "active": "var(--vkui--color_media_overlay--active, rgba(0, 0, 0, 0.48))"
   },
-  "colorBubbleTransparentHover": {
-    "normal": "var(--vkui--color_bubble_transparent_hover, rgba(0, 16, 61, 0.08))",
-    "hover": "var(--vkui--color_bubble_transparent_hover--hover, rgba(0, 16, 61, 0.12))",
-    "active": "var(--vkui--color_bubble_transparent_hover--active, rgba(0, 16, 61, 0.16))"
-  },
-  "colorBubbleTransparentActive": {
-    "normal": "var(--vkui--color_bubble_transparent_active, rgba(0, 16, 61, 0.12))",
-    "hover": "var(--vkui--color_bubble_transparent_active--hover, rgba(0, 16, 61, 0.16))",
-    "active": "var(--vkui--color_bubble_transparent_active--active, rgba(0, 16, 61, 0.2))"
-  },
   "colorAvatarTextRed": {
     "normal": "var(--vkui--color_avatar_text_red, #FFE4E0)",
     "hover": "var(--vkui--color_avatar_text_red--hover, #F5DCD9)",
@@ -710065,6 +711005,266 @@ exports[`snapshots > workSpaceChats theme > should match pseudo theme from CssVa
     "normal": "var(--vkui--color_avatar_text_pink, #C2345C)",
     "hover": "var(--vkui--color_avatar_text_pink--hover, #BA335B)",
     "active": "var(--vkui--color_avatar_text_pink--active, #B2315A)"
+  },
+  "chatColorTextMediumAlpha": {
+    "normal": "var(--vkui--chat_color_text_medium_alpha, rgba(17, 35, 55, 0.56))",
+    "hover": "var(--vkui--chat_color_text_medium_alpha--hover, rgba(17, 35, 55, 0.6))",
+    "active": "var(--vkui--chat_color_text_medium_alpha--active, rgba(17, 35, 55, 0.64))"
+  },
+  "chatColorIconNotificationNeutralAlpha": {
+    "normal": "var(--vkui--chat_color_icon_notification_neutral_alpha, rgba(67, 83, 103, 0.28))",
+    "hover": "var(--vkui--chat_color_icon_notification_neutral_alpha--hover, rgba(67, 83, 103, 0.32))",
+    "active": "var(--vkui--chat_color_icon_notification_neutral_alpha--active, rgba(67, 83, 103, 0.36))"
+  },
+  "chatColorIconNotificationRed": {
+    "normal": "var(--vkui--chat_color_icon_notification_red, #FF5C5C)",
+    "hover": "var(--vkui--chat_color_icon_notification_red--hover, #F5595B)",
+    "active": "var(--vkui--chat_color_icon_notification_red--active, #EB565A)"
+  },
+  "chatColorIconNotificationAccent": {
+    "normal": "var(--vkui--chat_color_icon_notification_accent, #0077FF)",
+    "hover": "var(--vkui--chat_color_icon_notification_accent--hover, #0073F7)",
+    "active": "var(--vkui--chat_color_icon_notification_accent--active, #006FEF)"
+  },
+  "chatColorBubbleBackgroundAccent": {
+    "normal": "var(--vkui--chat_color_bubble_background_accent, #D2E5FB)",
+    "hover": "var(--vkui--chat_color_bubble_background_accent--hover, #CADCF3)",
+    "active": "var(--vkui--chat_color_bubble_background_accent--active, #C1D4EC)"
+  },
+  "chatColorBubbleBackgroundNeutral": {
+    "normal": "var(--vkui--chat_color_bubble_background_neutral, #FFFFFF)",
+    "hover": "var(--vkui--chat_color_bubble_background_neutral--hover, #F5F5F7)",
+    "active": "var(--vkui--chat_color_bubble_background_neutral--active, #EBECEF)"
+  },
+  "chatColorBubbleHighlightAccentAlpha": {
+    "normal": "var(--vkui--chat_color_bubble_highlight_accent_alpha, rgba(0, 119, 255, 0.16))",
+    "hover": "var(--vkui--chat_color_bubble_highlight_accent_alpha--hover, rgba(0, 119, 255, 0.2))",
+    "active": "var(--vkui--chat_color_bubble_highlight_accent_alpha--active, rgba(0, 119, 255, 0.24))"
+  },
+  "chatColorBubbleHighlightAccentThemedAlpha": {
+    "normal": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha, rgba(0, 119, 255, 0.24))",
+    "hover": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha--hover, rgba(0, 119, 255, 0.28))",
+    "active": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha--active, rgba(0, 119, 255, 0.32))"
+  },
+  "chatColorBubbleTextRed": {
+    "normal": "var(--vkui--chat_color_bubble_text_red, #C43131)",
+    "hover": "var(--vkui--chat_color_bubble_text_red--hover, #BC3031)",
+    "active": "var(--vkui--chat_color_bubble_text_red--active, #B42E32)"
+  },
+  "chatColorBubbleTextOrange": {
+    "normal": "var(--vkui--chat_color_bubble_text_orange, #C84900)",
+    "hover": "var(--vkui--chat_color_bubble_text_orange--hover, #C04702)",
+    "active": "var(--vkui--chat_color_bubble_text_orange--active, #B84405)"
+  },
+  "chatColorBubbleTextPeach": {
+    "normal": "var(--vkui--chat_color_bubble_text_peach, #BE6116)",
+    "hover": "var(--vkui--chat_color_bubble_text_peach--hover, #B65E18)",
+    "active": "var(--vkui--chat_color_bubble_text_peach--active, #AF5B19)"
+  },
+  "chatColorBubbleTextYellow": {
+    "normal": "var(--vkui--chat_color_bubble_text_yellow, #987202)",
+    "hover": "var(--vkui--chat_color_bubble_text_yellow--hover, #926E04)",
+    "active": "var(--vkui--chat_color_bubble_text_yellow--active, #8C6A07)"
+  },
+  "chatColorBubbleTextLime": {
+    "normal": "var(--vkui--chat_color_bubble_text_lime, #5B841D)",
+    "hover": "var(--vkui--chat_color_bubble_text_lime--hover, #577F1E)",
+    "active": "var(--vkui--chat_color_bubble_text_lime--active, #547B20)"
+  },
+  "chatColorBubbleTextGreen": {
+    "normal": "var(--vkui--chat_color_bubble_text_green, #1C8022)",
+    "hover": "var(--vkui--chat_color_bubble_text_green--hover, #1B7C23)",
+    "active": "var(--vkui--chat_color_bubble_text_green--active, #1A7724)"
+  },
+  "chatColorBubbleTextCyan": {
+    "normal": "var(--vkui--chat_color_bubble_text_cyan, #097F94)",
+    "hover": "var(--vkui--chat_color_bubble_text_cyan--hover, #097B91)",
+    "active": "var(--vkui--chat_color_bubble_text_cyan--active, #08768D)"
+  },
+  "chatColorBubbleTextMint": {
+    "normal": "var(--vkui--chat_color_bubble_text_mint, #1E7D70)",
+    "hover": "var(--vkui--chat_color_bubble_text_mint--hover, #1D796E)",
+    "active": "var(--vkui--chat_color_bubble_text_mint--active, #1C746C)"
+  },
+  "chatColorBubbleTextSeagreen": {
+    "normal": "var(--vkui--chat_color_bubble_text_seagreen, #0F815B)",
+    "hover": "var(--vkui--chat_color_bubble_text_seagreen--hover, #0E7C5A)",
+    "active": "var(--vkui--chat_color_bubble_text_seagreen--active, #0E7859)"
+  },
+  "chatColorBubbleTextSky": {
+    "normal": "var(--vkui--chat_color_bubble_text_sky, #2B6D94)",
+    "hover": "var(--vkui--chat_color_bubble_text_sky--hover, #296991)",
+    "active": "var(--vkui--chat_color_bubble_text_sky--active, #28668D)"
+  },
+  "chatColorBubbleTextBlue": {
+    "normal": "var(--vkui--chat_color_bubble_text_blue, #205EC2)",
+    "hover": "var(--vkui--chat_color_bubble_text_blue--hover, #1F5BBD)",
+    "active": "var(--vkui--chat_color_bubble_text_blue--active, #1D58B7)"
+  },
+  "chatColorBubbleTextIndigo": {
+    "normal": "var(--vkui--chat_color_bubble_text_indigo, #4C47C8)",
+    "hover": "var(--vkui--chat_color_bubble_text_indigo--hover, #4945C2)",
+    "active": "var(--vkui--chat_color_bubble_text_indigo--active, #4643BD)"
+  },
+  "chatColorBubbleTextViolet": {
+    "normal": "var(--vkui--chat_color_bubble_text_violet, #7042AC)",
+    "hover": "var(--vkui--chat_color_bubble_text_violet--hover, #6C40A8)",
+    "active": "var(--vkui--chat_color_bubble_text_violet--active, #673EA3)"
+  },
+  "chatColorBubbleTextLavender": {
+    "normal": "var(--vkui--chat_color_bubble_text_lavender, #6D5292)",
+    "hover": "var(--vkui--chat_color_bubble_text_lavender--hover, #694F8F)",
+    "active": "var(--vkui--chat_color_bubble_text_lavender--active, #644D8B)"
+  },
+  "chatColorBubbleTextCoral": {
+    "normal": "var(--vkui--chat_color_bubble_text_coral, #A53848)",
+    "hover": "var(--vkui--chat_color_bubble_text_coral--hover, #9E3648)",
+    "active": "var(--vkui--chat_color_bubble_text_coral--active, #983547)"
+  },
+  "chatColorBubbleTextPink": {
+    "normal": "var(--vkui--chat_color_bubble_text_pink, #A22A60)",
+    "hover": "var(--vkui--chat_color_bubble_text_pink--hover, #9C295F)",
+    "active": "var(--vkui--chat_color_bubble_text_pink--active, #95285D)"
+  },
+  "chatColorOtherTertiaryAlpha": {
+    "normal": "var(--vkui--chat_color_other_tertiary_alpha, rgba(0, 16, 61, 0.03))",
+    "hover": "var(--vkui--chat_color_other_tertiary_alpha--hover, rgba(0, 16, 61, 0.06))",
+    "active": "var(--vkui--chat_color_other_tertiary_alpha--active, rgba(0, 16, 61, 0.08))"
+  },
+  "chatColorOtherPullBackgroundAccentAlpha": {
+    "normal": "var(--vkui--chat_color_other_pull_background_accent_alpha, rgba(0, 119, 255, 0.06))",
+    "hover": "var(--vkui--chat_color_other_pull_background_accent_alpha--hover, rgba(0, 119, 255, 0.1))",
+    "active": "var(--vkui--chat_color_other_pull_background_accent_alpha--active, rgba(0, 119, 255, 0.14))"
+  },
+  "chatColorOtherPullProgressAccentAlpha": {
+    "normal": "var(--vkui--chat_color_other_pull_progress_accent_alpha, rgba(0, 119, 255, 0.08))",
+    "hover": "var(--vkui--chat_color_other_pull_progress_accent_alpha--hover, rgba(0, 119, 255, 0.12))",
+    "active": "var(--vkui--chat_color_other_pull_progress_accent_alpha--active, rgba(0, 119, 255, 0.16))"
+  },
+  "chatColorOtherBackgroundBlurAlpha": {
+    "normal": "var(--vkui--chat_color_other_background_blur_alpha, rgba(255, 255, 255, 0.01))",
+    "hover": "var(--vkui--chat_color_other_background_blur_alpha--hover, rgba(255, 255, 255, 0.05))",
+    "active": "var(--vkui--chat_color_other_background_blur_alpha--active, rgba(255, 255, 255, 0.09))"
+  },
+  "chatColorOtherBackgroundMediaAlpha": {
+    "normal": "var(--vkui--chat_color_other_background_media_alpha, rgba(0, 16, 61, 0.12))",
+    "hover": "var(--vkui--chat_color_other_background_media_alpha--hover, rgba(0, 16, 61, 0.16))",
+    "active": "var(--vkui--chat_color_other_background_media_alpha--active, rgba(0, 16, 61, 0.2))"
+  },
+  "chatColorOtherHighlight": {
+    "normal": "var(--vkui--chat_color_other_highlight, #FFF1AD)",
+    "hover": "var(--vkui--chat_color_other_highlight--hover, #F5E8A9)",
+    "active": "var(--vkui--chat_color_other_highlight--active, #EBDFA4)"
+  },
+  "chatColorOtherThreadsBackgroundAlpha": {
+    "normal": "var(--vkui--chat_color_other_threads_background_alpha, rgba(17, 35, 55, 0.03))",
+    "hover": "var(--vkui--chat_color_other_threads_background_alpha--hover, rgba(17, 35, 55, 0.07))",
+    "active": "var(--vkui--chat_color_other_threads_background_alpha--active, rgba(17, 35, 55, 0.11))"
+  },
+  "chatColorViewerOverlay": {
+    "normal": "var(--vkui--chat_color_viewer_overlay, rgba(25, 25, 26, 0.9))",
+    "hover": "var(--vkui--chat_color_viewer_overlay--hover, rgba(25, 25, 26, 0.9400000000000001))",
+    "active": "var(--vkui--chat_color_viewer_overlay--active, rgba(25, 25, 26, 0.98))"
+  },
+  "chatColorMediaOverlay": {
+    "normal": "var(--vkui--chat_color_media_overlay, rgba(0, 0, 0, 0.4))",
+    "hover": "var(--vkui--chat_color_media_overlay--hover, rgba(0, 0, 0, 0.44))",
+    "active": "var(--vkui--chat_color_media_overlay--active, rgba(0, 0, 0, 0.48))"
+  },
+  "chatColorBubbleTransparent": {
+    "normal": "var(--vkui--chat_color_bubble_transparent, transparent)",
+    "hover": "var(--vkui--chat_color_bubble_transparent--hover, rgba(0, 16, 61, 0.08))",
+    "active": "var(--vkui--chat_color_bubble_transparent--active, rgba(0, 16, 61, 0.12))"
+  },
+  "colorBubbleTransparentHover": {
+    "normal": "var(--vkui--color_bubble_transparent_hover, rgba(0, 16, 61, 0.08))",
+    "hover": "var(--vkui--color_bubble_transparent_hover--hover, rgba(0, 16, 61, 0.12))",
+    "active": "var(--vkui--color_bubble_transparent_hover--active, rgba(0, 16, 61, 0.16))"
+  },
+  "colorBubbleTransparentActive": {
+    "normal": "var(--vkui--color_bubble_transparent_active, rgba(0, 16, 61, 0.12))",
+    "hover": "var(--vkui--color_bubble_transparent_active--hover, rgba(0, 16, 61, 0.16))",
+    "active": "var(--vkui--color_bubble_transparent_active--active, rgba(0, 16, 61, 0.2))"
+  },
+  "chatColorAvatarTextRed": {
+    "normal": "var(--vkui--chat_color_avatar_text_red, #FFE4E0)",
+    "hover": "var(--vkui--chat_color_avatar_text_red--hover, #F5DCD9)",
+    "active": "var(--vkui--chat_color_avatar_text_red--active, #EBD3D3)"
+  },
+  "chatColorAvatarTextOrange": {
+    "normal": "var(--vkui--chat_color_avatar_text_orange, #FFF0E5)",
+    "hover": "var(--vkui--chat_color_avatar_text_orange--hover, #F5E7DE)",
+    "active": "var(--vkui--chat_color_avatar_text_orange--active, #EBDED8)"
+  },
+  "chatColorAvatarTextPeach": {
+    "normal": "var(--vkui--chat_color_avatar_text_peach, #C25B21)",
+    "hover": "var(--vkui--chat_color_avatar_text_peach--hover, #BA5822)",
+    "active": "var(--vkui--chat_color_avatar_text_peach--active, #B25523)"
+  },
+  "chatColorAvatarTextYellow": {
+    "normal": "var(--vkui--chat_color_avatar_text_yellow, #C76722)",
+    "hover": "var(--vkui--chat_color_avatar_text_yellow--hover, #BF6423)",
+    "active": "var(--vkui--chat_color_avatar_text_yellow--active, #B76024)"
+  },
+  "chatColorAvatarTextLime": {
+    "normal": "var(--vkui--chat_color_avatar_text_lime, #2A9231)",
+    "hover": "var(--vkui--chat_color_avatar_text_lime--hover, #288D31)",
+    "active": "var(--vkui--chat_color_avatar_text_lime--active, #278832)"
+  },
+  "chatColorAvatarTextGreen": {
+    "normal": "var(--vkui--chat_color_avatar_text_green, #ECFEDF)",
+    "hover": "var(--vkui--chat_color_avatar_text_green--hover, #E3F4D9)",
+    "active": "var(--vkui--chat_color_avatar_text_green--active, #D9EBD2)"
+  },
+  "chatColorAvatarTextCyan": {
+    "normal": "var(--vkui--chat_color_avatar_text_cyan, #F0FDFF)",
+    "hover": "var(--vkui--chat_color_avatar_text_cyan--hover, #E6F4F7)",
+    "active": "var(--vkui--chat_color_avatar_text_cyan--active, #DDEAEF)"
+  },
+  "chatColorAvatarTextMint": {
+    "normal": "var(--vkui--chat_color_avatar_text_mint, #189686)",
+    "hover": "var(--vkui--chat_color_avatar_text_mint--hover, #179183)",
+    "active": "var(--vkui--chat_color_avatar_text_mint--active, #168B80)"
+  },
+  "chatColorAvatarTextSeagreen": {
+    "normal": "var(--vkui--chat_color_avatar_text_seagreen, #EBFFF8)",
+    "hover": "var(--vkui--chat_color_avatar_text_seagreen--hover, #E2F5F1)",
+    "active": "var(--vkui--chat_color_avatar_text_seagreen--active, #D8ECE9)"
+  },
+  "chatColorAvatarTextSky": {
+    "normal": "var(--vkui--chat_color_avatar_text_sky, #0088D6)",
+    "hover": "var(--vkui--chat_color_avatar_text_sky--hover, #0083D0)",
+    "active": "var(--vkui--chat_color_avatar_text_sky--active, #007ECA)"
+  },
+  "chatColorAvatarTextBlue": {
+    "normal": "var(--vkui--chat_color_avatar_text_blue, #E0ECFF)",
+    "hover": "var(--vkui--chat_color_avatar_text_blue--hover, #D7E3F7)",
+    "active": "var(--vkui--chat_color_avatar_text_blue--active, #CEDAEF)"
+  },
+  "chatColorAvatarTextIndigo": {
+    "normal": "var(--vkui--chat_color_avatar_text_indigo, #E6E5FF)",
+    "hover": "var(--vkui--chat_color_avatar_text_indigo--hover, #DDDCF7)",
+    "active": "var(--vkui--chat_color_avatar_text_indigo--active, #D4D4EF)"
+  },
+  "chatColorAvatarTextViolet": {
+    "normal": "var(--vkui--chat_color_avatar_text_violet, #F2EAFE)",
+    "hover": "var(--vkui--chat_color_avatar_text_violet--hover, #E8E1F6)",
+    "active": "var(--vkui--chat_color_avatar_text_violet--active, #DFD9EF)"
+  },
+  "chatColorAvatarTextLavender": {
+    "normal": "var(--vkui--chat_color_avatar_text_lavender, #874DD6)",
+    "hover": "var(--vkui--chat_color_avatar_text_lavender--hover, #824BD0)",
+    "active": "var(--vkui--chat_color_avatar_text_lavender--active, #7C48CA)"
+  },
+  "chatColorAvatarTextCoral": {
+    "normal": "var(--vkui--chat_color_avatar_text_coral, #CD3D50)",
+    "hover": "var(--vkui--chat_color_avatar_text_coral--hover, #C53B4F)",
+    "active": "var(--vkui--chat_color_avatar_text_coral--active, #BD394E)"
+  },
+  "chatColorAvatarTextPink": {
+    "normal": "var(--vkui--chat_color_avatar_text_pink, #C2345C)",
+    "hover": "var(--vkui--chat_color_avatar_text_pink--hover, #BA335B)",
+    "active": "var(--vkui--chat_color_avatar_text_pink--active, #B2315A)"
   },
   "widthTouch": "var(--vkui--width_touch, \\"(max-width: 767px)\\")",
   "widthToTouch": "var(--vkui--width_to_touch, \\"(max-width: 767px)\\")",
@@ -711887,16 +713087,6 @@ exports[`snapshots > workSpaceChats theme > should match root theme snapshot 1`]
     "hover": "rgba(0, 0, 0, 0.44)",
     "active": "rgba(0, 0, 0, 0.48)"
   },
-  "colorBubbleTransparentHover": {
-    "normal": "rgba(0, 16, 61, 0.08)",
-    "hover": "rgba(0, 16, 61, 0.12)",
-    "active": "rgba(0, 16, 61, 0.16)"
-  },
-  "colorBubbleTransparentActive": {
-    "normal": "rgba(0, 16, 61, 0.12)",
-    "hover": "rgba(0, 16, 61, 0.16)",
-    "active": "rgba(0, 16, 61, 0.2)"
-  },
   "colorAvatarTextRed": {
     "normal": "#FFE4E0",
     "hover": "#F5DCD9",
@@ -711973,6 +713163,266 @@ exports[`snapshots > workSpaceChats theme > should match root theme snapshot 1`]
     "active": "#BD394E"
   },
   "colorAvatarTextPink": {
+    "normal": "#C2345C",
+    "hover": "#BA335B",
+    "active": "#B2315A"
+  },
+  "chatColorTextMediumAlpha": {
+    "normal": "rgba(17, 35, 55, 0.56)",
+    "hover": "rgba(17, 35, 55, 0.6)",
+    "active": "rgba(17, 35, 55, 0.64)"
+  },
+  "chatColorIconNotificationNeutralAlpha": {
+    "normal": "rgba(67, 83, 103, 0.28)",
+    "hover": "rgba(67, 83, 103, 0.32)",
+    "active": "rgba(67, 83, 103, 0.36)"
+  },
+  "chatColorIconNotificationRed": {
+    "normal": "#FF5C5C",
+    "hover": "#F5595B",
+    "active": "#EB565A"
+  },
+  "chatColorIconNotificationAccent": {
+    "normal": "#0077FF",
+    "hover": "#0073F7",
+    "active": "#006FEF"
+  },
+  "chatColorBubbleBackgroundAccent": {
+    "normal": "#D2E5FB",
+    "hover": "#CADCF3",
+    "active": "#C1D4EC"
+  },
+  "chatColorBubbleBackgroundNeutral": {
+    "normal": "#FFFFFF",
+    "hover": "#F5F5F7",
+    "active": "#EBECEF"
+  },
+  "chatColorBubbleHighlightAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.16)",
+    "hover": "rgba(0, 119, 255, 0.2)",
+    "active": "rgba(0, 119, 255, 0.24)"
+  },
+  "chatColorBubbleHighlightAccentThemedAlpha": {
+    "normal": "rgba(0, 119, 255, 0.24)",
+    "hover": "rgba(0, 119, 255, 0.28)",
+    "active": "rgba(0, 119, 255, 0.32)"
+  },
+  "chatColorBubbleTextRed": {
+    "normal": "#C43131",
+    "hover": "#BC3031",
+    "active": "#B42E32"
+  },
+  "chatColorBubbleTextOrange": {
+    "normal": "#C84900",
+    "hover": "#C04702",
+    "active": "#B84405"
+  },
+  "chatColorBubbleTextPeach": {
+    "normal": "#BE6116",
+    "hover": "#B65E18",
+    "active": "#AF5B19"
+  },
+  "chatColorBubbleTextYellow": {
+    "normal": "#987202",
+    "hover": "#926E04",
+    "active": "#8C6A07"
+  },
+  "chatColorBubbleTextLime": {
+    "normal": "#5B841D",
+    "hover": "#577F1E",
+    "active": "#547B20"
+  },
+  "chatColorBubbleTextGreen": {
+    "normal": "#1C8022",
+    "hover": "#1B7C23",
+    "active": "#1A7724"
+  },
+  "chatColorBubbleTextCyan": {
+    "normal": "#097F94",
+    "hover": "#097B91",
+    "active": "#08768D"
+  },
+  "chatColorBubbleTextMint": {
+    "normal": "#1E7D70",
+    "hover": "#1D796E",
+    "active": "#1C746C"
+  },
+  "chatColorBubbleTextSeagreen": {
+    "normal": "#0F815B",
+    "hover": "#0E7C5A",
+    "active": "#0E7859"
+  },
+  "chatColorBubbleTextSky": {
+    "normal": "#2B6D94",
+    "hover": "#296991",
+    "active": "#28668D"
+  },
+  "chatColorBubbleTextBlue": {
+    "normal": "#205EC2",
+    "hover": "#1F5BBD",
+    "active": "#1D58B7"
+  },
+  "chatColorBubbleTextIndigo": {
+    "normal": "#4C47C8",
+    "hover": "#4945C2",
+    "active": "#4643BD"
+  },
+  "chatColorBubbleTextViolet": {
+    "normal": "#7042AC",
+    "hover": "#6C40A8",
+    "active": "#673EA3"
+  },
+  "chatColorBubbleTextLavender": {
+    "normal": "#6D5292",
+    "hover": "#694F8F",
+    "active": "#644D8B"
+  },
+  "chatColorBubbleTextCoral": {
+    "normal": "#A53848",
+    "hover": "#9E3648",
+    "active": "#983547"
+  },
+  "chatColorBubbleTextPink": {
+    "normal": "#A22A60",
+    "hover": "#9C295F",
+    "active": "#95285D"
+  },
+  "chatColorOtherTertiaryAlpha": {
+    "normal": "rgba(0, 16, 61, 0.03)",
+    "hover": "rgba(0, 16, 61, 0.06)",
+    "active": "rgba(0, 16, 61, 0.08)"
+  },
+  "chatColorOtherPullBackgroundAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.06)",
+    "hover": "rgba(0, 119, 255, 0.1)",
+    "active": "rgba(0, 119, 255, 0.14)"
+  },
+  "chatColorOtherPullProgressAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.08)",
+    "hover": "rgba(0, 119, 255, 0.12)",
+    "active": "rgba(0, 119, 255, 0.16)"
+  },
+  "chatColorOtherBackgroundBlurAlpha": {
+    "normal": "rgba(255, 255, 255, 0.01)",
+    "hover": "rgba(255, 255, 255, 0.05)",
+    "active": "rgba(255, 255, 255, 0.09)"
+  },
+  "chatColorOtherBackgroundMediaAlpha": {
+    "normal": "rgba(0, 16, 61, 0.12)",
+    "hover": "rgba(0, 16, 61, 0.16)",
+    "active": "rgba(0, 16, 61, 0.2)"
+  },
+  "chatColorOtherHighlight": {
+    "normal": "#FFF1AD",
+    "hover": "#F5E8A9",
+    "active": "#EBDFA4"
+  },
+  "chatColorOtherThreadsBackgroundAlpha": {
+    "normal": "rgba(17, 35, 55, 0.03)",
+    "hover": "rgba(17, 35, 55, 0.07)",
+    "active": "rgba(17, 35, 55, 0.11)"
+  },
+  "chatColorViewerOverlay": {
+    "normal": "rgba(25, 25, 26, 0.9)",
+    "hover": "rgba(25, 25, 26, 0.9400000000000001)",
+    "active": "rgba(25, 25, 26, 0.98)"
+  },
+  "chatColorMediaOverlay": {
+    "normal": "rgba(0, 0, 0, 0.4)",
+    "hover": "rgba(0, 0, 0, 0.44)",
+    "active": "rgba(0, 0, 0, 0.48)"
+  },
+  "chatColorBubbleTransparent": {
+    "normal": "transparent",
+    "hover": "rgba(0, 16, 61, 0.08)",
+    "active": "rgba(0, 16, 61, 0.12)"
+  },
+  "colorBubbleTransparentHover": {
+    "normal": "rgba(0, 16, 61, 0.08)",
+    "hover": "rgba(0, 16, 61, 0.12)",
+    "active": "rgba(0, 16, 61, 0.16)"
+  },
+  "colorBubbleTransparentActive": {
+    "normal": "rgba(0, 16, 61, 0.12)",
+    "hover": "rgba(0, 16, 61, 0.16)",
+    "active": "rgba(0, 16, 61, 0.2)"
+  },
+  "chatColorAvatarTextRed": {
+    "normal": "#FFE4E0",
+    "hover": "#F5DCD9",
+    "active": "#EBD3D3"
+  },
+  "chatColorAvatarTextOrange": {
+    "normal": "#FFF0E5",
+    "hover": "#F5E7DE",
+    "active": "#EBDED8"
+  },
+  "chatColorAvatarTextPeach": {
+    "normal": "#C25B21",
+    "hover": "#BA5822",
+    "active": "#B25523"
+  },
+  "chatColorAvatarTextYellow": {
+    "normal": "#C76722",
+    "hover": "#BF6423",
+    "active": "#B76024"
+  },
+  "chatColorAvatarTextLime": {
+    "normal": "#2A9231",
+    "hover": "#288D31",
+    "active": "#278832"
+  },
+  "chatColorAvatarTextGreen": {
+    "normal": "#ECFEDF",
+    "hover": "#E3F4D9",
+    "active": "#D9EBD2"
+  },
+  "chatColorAvatarTextCyan": {
+    "normal": "#F0FDFF",
+    "hover": "#E6F4F7",
+    "active": "#DDEAEF"
+  },
+  "chatColorAvatarTextMint": {
+    "normal": "#189686",
+    "hover": "#179183",
+    "active": "#168B80"
+  },
+  "chatColorAvatarTextSeagreen": {
+    "normal": "#EBFFF8",
+    "hover": "#E2F5F1",
+    "active": "#D8ECE9"
+  },
+  "chatColorAvatarTextSky": {
+    "normal": "#0088D6",
+    "hover": "#0083D0",
+    "active": "#007ECA"
+  },
+  "chatColorAvatarTextBlue": {
+    "normal": "#E0ECFF",
+    "hover": "#D7E3F7",
+    "active": "#CEDAEF"
+  },
+  "chatColorAvatarTextIndigo": {
+    "normal": "#E6E5FF",
+    "hover": "#DDDCF7",
+    "active": "#D4D4EF"
+  },
+  "chatColorAvatarTextViolet": {
+    "normal": "#F2EAFE",
+    "hover": "#E8E1F6",
+    "active": "#DFD9EF"
+  },
+  "chatColorAvatarTextLavender": {
+    "normal": "#874DD6",
+    "hover": "#824BD0",
+    "active": "#7C48CA"
+  },
+  "chatColorAvatarTextCoral": {
+    "normal": "#CD3D50",
+    "hover": "#C53B4F",
+    "active": "#BD394E"
+  },
+  "chatColorAvatarTextPink": {
     "normal": "#C2345C",
     "hover": "#BA335B",
     "active": "#B2315A"
@@ -717801,34 +719251,6 @@ exports[`snapshots > workSpaceChatsDark theme > should match cssVars snapshot 1`
       "value": "var(--vkui--color_media_overlay--active, rgba(0, 0, 0, 0.48))"
     }
   },
-  "colorBubbleTransparentHover": {
-    "normal": {
-      "name": "--vkui--color_bubble_transparent_hover",
-      "value": "var(--vkui--color_bubble_transparent_hover, rgba(255, 255, 255, 0.08))"
-    },
-    "hover": {
-      "name": "--vkui--color_bubble_transparent_hover--hover",
-      "value": "var(--vkui--color_bubble_transparent_hover--hover, rgba(255, 255, 255, 0.12))"
-    },
-    "active": {
-      "name": "--vkui--color_bubble_transparent_hover--active",
-      "value": "var(--vkui--color_bubble_transparent_hover--active, rgba(255, 255, 255, 0.16))"
-    }
-  },
-  "colorBubbleTransparentActive": {
-    "normal": {
-      "name": "--vkui--color_bubble_transparent_active",
-      "value": "var(--vkui--color_bubble_transparent_active, rgba(255, 255, 255, 0.12))"
-    },
-    "hover": {
-      "name": "--vkui--color_bubble_transparent_active--hover",
-      "value": "var(--vkui--color_bubble_transparent_active--hover, rgba(255, 255, 255, 0.16))"
-    },
-    "active": {
-      "name": "--vkui--color_bubble_transparent_active--active",
-      "value": "var(--vkui--color_bubble_transparent_active--active, rgba(255, 255, 255, 0.2))"
-    }
-  },
   "colorAvatarTextRed": {
     "normal": {
       "name": "--vkui--color_avatar_text_red",
@@ -718051,6 +719473,734 @@ exports[`snapshots > workSpaceChatsDark theme > should match cssVars snapshot 1`
     "active": {
       "name": "--vkui--color_avatar_text_pink--active",
       "value": "var(--vkui--color_avatar_text_pink--active, #C74469)"
+    }
+  },
+  "chatColorTextMediumAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_text_medium_alpha",
+      "value": "var(--vkui--chat_color_text_medium_alpha, rgba(255, 255, 255, 0.64))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_text_medium_alpha--hover",
+      "value": "var(--vkui--chat_color_text_medium_alpha--hover, rgba(255, 255, 255, 0.68))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_text_medium_alpha--active",
+      "value": "var(--vkui--chat_color_text_medium_alpha--active, rgba(255, 255, 255, 0.72))"
+    }
+  },
+  "chatColorIconNotificationNeutralAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_icon_notification_neutral_alpha",
+      "value": "var(--vkui--chat_color_icon_notification_neutral_alpha, rgba(250, 252, 255, 0.28))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_icon_notification_neutral_alpha--hover",
+      "value": "var(--vkui--chat_color_icon_notification_neutral_alpha--hover, rgba(250, 252, 255, 0.32))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_icon_notification_neutral_alpha--active",
+      "value": "var(--vkui--chat_color_icon_notification_neutral_alpha--active, rgba(250, 252, 255, 0.36))"
+    }
+  },
+  "chatColorIconNotificationRed": {
+    "normal": {
+      "name": "--vkui--chat_color_icon_notification_red",
+      "value": "var(--vkui--chat_color_icon_notification_red, #FF5C5C)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_icon_notification_red--hover",
+      "value": "var(--vkui--chat_color_icon_notification_red--hover, #FF6363)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_icon_notification_red--active",
+      "value": "var(--vkui--chat_color_icon_notification_red--active, #FF6969)"
+    }
+  },
+  "chatColorIconNotificationAccent": {
+    "normal": {
+      "name": "--vkui--chat_color_icon_notification_accent",
+      "value": "var(--vkui--chat_color_icon_notification_accent, #5A9EFF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_icon_notification_accent--hover",
+      "value": "var(--vkui--chat_color_icon_notification_accent--hover, #61A2FF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_icon_notification_accent--active",
+      "value": "var(--vkui--chat_color_icon_notification_accent--active, #67A6FF)"
+    }
+  },
+  "chatColorBubbleBackgroundAccent": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_background_accent",
+      "value": "var(--vkui--chat_color_bubble_background_accent, #1C3450)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_background_accent--hover",
+      "value": "var(--vkui--chat_color_bubble_background_accent--hover, #253C57)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_background_accent--active",
+      "value": "var(--vkui--chat_color_bubble_background_accent--active, #2E445E)"
+    }
+  },
+  "chatColorBubbleBackgroundNeutral": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_background_neutral",
+      "value": "var(--vkui--chat_color_bubble_background_neutral, #303030)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_background_neutral--hover",
+      "value": "var(--vkui--chat_color_bubble_background_neutral--hover, #383838)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_background_neutral--active",
+      "value": "var(--vkui--chat_color_bubble_background_neutral--active, #414141)"
+    }
+  },
+  "chatColorBubbleHighlightAccentAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_alpha",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_alpha, rgba(0, 119, 255, 0.32))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_alpha--hover",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_alpha--hover, rgba(0, 119, 255, 0.36))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_alpha--active",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_alpha--active, rgba(0, 119, 255, 0.4))"
+    }
+  },
+  "chatColorBubbleHighlightAccentThemedAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_themed_alpha",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha, rgba(255, 255, 255, 0.12))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_themed_alpha--hover",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha--hover, rgba(255, 255, 255, 0.16))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_highlight_accent_themed_alpha--active",
+      "value": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha--active, rgba(255, 255, 255, 0.2))"
+    }
+  },
+  "chatColorBubbleTextRed": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_red",
+      "value": "var(--vkui--chat_color_bubble_text_red, #FF6464)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_red--hover",
+      "value": "var(--vkui--chat_color_bubble_text_red--hover, #FF6A6A)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_red--active",
+      "value": "var(--vkui--chat_color_bubble_text_red--active, #FF7070)"
+    }
+  },
+  "chatColorBubbleTextOrange": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_orange",
+      "value": "var(--vkui--chat_color_bubble_text_orange, #F68E42)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_orange--hover",
+      "value": "var(--vkui--chat_color_bubble_text_orange--hover, #F6934A)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_orange--active",
+      "value": "var(--vkui--chat_color_bubble_text_orange--active, #F79751)"
+    }
+  },
+  "chatColorBubbleTextPeach": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_peach",
+      "value": "var(--vkui--chat_color_bubble_text_peach, #FFB980)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_peach--hover",
+      "value": "var(--vkui--chat_color_bubble_text_peach--hover, #FFBC85)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_peach--active",
+      "value": "var(--vkui--chat_color_bubble_text_peach--active, #FFBF8A)"
+    }
+  },
+  "chatColorBubbleTextYellow": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_yellow",
+      "value": "var(--vkui--chat_color_bubble_text_yellow, #FFD65C)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_yellow--hover",
+      "value": "var(--vkui--chat_color_bubble_text_yellow--hover, #FFD863)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_yellow--active",
+      "value": "var(--vkui--chat_color_bubble_text_yellow--active, #FFD969)"
+    }
+  },
+  "chatColorBubbleTextLime": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_lime",
+      "value": "var(--vkui--chat_color_bubble_text_lime, #C3F07F)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_lime--hover",
+      "value": "var(--vkui--chat_color_bubble_text_lime--hover, #C5F184)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_lime--active",
+      "value": "var(--vkui--chat_color_bubble_text_lime--active, #C8F189)"
+    }
+  },
+  "chatColorBubbleTextGreen": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_green",
+      "value": "var(--vkui--chat_color_bubble_text_green, #43CC4C)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_green--hover",
+      "value": "var(--vkui--chat_color_bubble_text_green--hover, #4BCE53)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_green--active",
+      "value": "var(--vkui--chat_color_bubble_text_green--active, #52D05A)"
+    }
+  },
+  "chatColorBubbleTextCyan": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_cyan",
+      "value": "var(--vkui--chat_color_bubble_text_cyan, #22CEEC)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_cyan--hover",
+      "value": "var(--vkui--chat_color_bubble_text_cyan--hover, #2BD0ED)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_cyan--active",
+      "value": "var(--vkui--chat_color_bubble_text_cyan--active, #34D2EE)"
+    }
+  },
+  "chatColorBubbleTextMint": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_mint",
+      "value": "var(--vkui--chat_color_bubble_text_mint, #7BEADB)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_mint--hover",
+      "value": "var(--vkui--chat_color_bubble_text_mint--hover, #80EBDC)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_mint--active",
+      "value": "var(--vkui--chat_color_bubble_text_mint--active, #86ECDE)"
+    }
+  },
+  "chatColorBubbleTextSeagreen": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_seagreen",
+      "value": "var(--vkui--chat_color_bubble_text_seagreen, #42D7A5)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_seagreen--hover",
+      "value": "var(--vkui--chat_color_bubble_text_seagreen--hover, #4AD9A9)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_seagreen--active",
+      "value": "var(--vkui--chat_color_bubble_text_seagreen--active, #51DAAC)"
+    }
+  },
+  "chatColorBubbleTextSky": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_sky",
+      "value": "var(--vkui--chat_color_bubble_text_sky, #9EDBFF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_sky--hover",
+      "value": "var(--vkui--chat_color_bubble_text_sky--hover, #A2DCFF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_sky--active",
+      "value": "var(--vkui--chat_color_bubble_text_sky--active, #A6DEFF)"
+    }
+  },
+  "chatColorBubbleTextBlue": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_blue",
+      "value": "var(--vkui--chat_color_bubble_text_blue, #629FFF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_blue--hover",
+      "value": "var(--vkui--chat_color_bubble_text_blue--hover, #68A3FF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_blue--active",
+      "value": "var(--vkui--chat_color_bubble_text_blue--active, #6FA7FF)"
+    }
+  },
+  "chatColorBubbleTextIndigo": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_indigo",
+      "value": "var(--vkui--chat_color_bubble_text_indigo, #8E89FF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_indigo--hover",
+      "value": "var(--vkui--chat_color_bubble_text_indigo--hover, #938EFF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_indigo--active",
+      "value": "var(--vkui--chat_color_bubble_text_indigo--active, #9792FF)"
+    }
+  },
+  "chatColorBubbleTextViolet": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_violet",
+      "value": "var(--vkui--chat_color_bubble_text_violet, #B884FF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_violet--hover",
+      "value": "var(--vkui--chat_color_bubble_text_violet--hover, #BB89FF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_violet--active",
+      "value": "var(--vkui--chat_color_bubble_text_violet--active, #BE8EFF)"
+    }
+  },
+  "chatColorBubbleTextLavender": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_lavender",
+      "value": "var(--vkui--chat_color_bubble_text_lavender, #D3B2FF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_lavender--hover",
+      "value": "var(--vkui--chat_color_bubble_text_lavender--hover, #D5B5FF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_lavender--active",
+      "value": "var(--vkui--chat_color_bubble_text_lavender--active, #D7B8FF)"
+    }
+  },
+  "chatColorBubbleTextCoral": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_coral",
+      "value": "var(--vkui--chat_color_bubble_text_coral, #FEA4A4)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_coral--hover",
+      "value": "var(--vkui--chat_color_bubble_text_coral--hover, #FEA8A8)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_coral--active",
+      "value": "var(--vkui--chat_color_bubble_text_coral--active, #FEABAB)"
+    }
+  },
+  "chatColorBubbleTextPink": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_text_pink",
+      "value": "var(--vkui--chat_color_bubble_text_pink, #FFBFDC)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_text_pink--hover",
+      "value": "var(--vkui--chat_color_bubble_text_pink--hover, #FFC2DD)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_text_pink--active",
+      "value": "var(--vkui--chat_color_bubble_text_pink--active, #FFC4DF)"
+    }
+  },
+  "chatColorOtherTertiaryAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_tertiary_alpha",
+      "value": "var(--vkui--chat_color_other_tertiary_alpha, rgba(255, 255, 255, 0.04))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_tertiary_alpha--hover",
+      "value": "var(--vkui--chat_color_other_tertiary_alpha--hover, rgba(255, 255, 255, 0.08))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_tertiary_alpha--active",
+      "value": "var(--vkui--chat_color_other_tertiary_alpha--active, rgba(255, 255, 255, 0.12))"
+    }
+  },
+  "chatColorOtherPullBackgroundAccentAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_pull_background_accent_alpha",
+      "value": "var(--vkui--chat_color_other_pull_background_accent_alpha, rgba(255, 255, 255, 0.08))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_pull_background_accent_alpha--hover",
+      "value": "var(--vkui--chat_color_other_pull_background_accent_alpha--hover, rgba(255, 255, 255, 0.12))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_pull_background_accent_alpha--active",
+      "value": "var(--vkui--chat_color_other_pull_background_accent_alpha--active, rgba(255, 255, 255, 0.16))"
+    }
+  },
+  "chatColorOtherPullProgressAccentAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_pull_progress_accent_alpha",
+      "value": "var(--vkui--chat_color_other_pull_progress_accent_alpha, rgba(0, 119, 255, 0.24))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_pull_progress_accent_alpha--hover",
+      "value": "var(--vkui--chat_color_other_pull_progress_accent_alpha--hover, rgba(0, 119, 255, 0.28))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_pull_progress_accent_alpha--active",
+      "value": "var(--vkui--chat_color_other_pull_progress_accent_alpha--active, rgba(0, 119, 255, 0.32))"
+    }
+  },
+  "chatColorOtherBackgroundBlurAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_background_blur_alpha",
+      "value": "var(--vkui--chat_color_other_background_blur_alpha, rgba(255, 255, 255, 0.01))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_background_blur_alpha--hover",
+      "value": "var(--vkui--chat_color_other_background_blur_alpha--hover, rgba(255, 255, 255, 0.05))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_background_blur_alpha--active",
+      "value": "var(--vkui--chat_color_other_background_blur_alpha--active, rgba(255, 255, 255, 0.09))"
+    }
+  },
+  "chatColorOtherBackgroundMediaAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_background_media_alpha",
+      "value": "var(--vkui--chat_color_other_background_media_alpha, rgba(255, 255, 255, 0.08))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_background_media_alpha--hover",
+      "value": "var(--vkui--chat_color_other_background_media_alpha--hover, rgba(255, 255, 255, 0.12))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_background_media_alpha--active",
+      "value": "var(--vkui--chat_color_other_background_media_alpha--active, rgba(255, 255, 255, 0.16))"
+    }
+  },
+  "chatColorOtherHighlight": {
+    "normal": {
+      "name": "--vkui--chat_color_other_highlight",
+      "value": "var(--vkui--chat_color_other_highlight, #6C4E00)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_highlight--hover",
+      "value": "var(--vkui--chat_color_other_highlight--hover, #72550A)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_highlight--active",
+      "value": "var(--vkui--chat_color_other_highlight--active, #785C14)"
+    }
+  },
+  "chatColorOtherThreadsBackgroundAlpha": {
+    "normal": {
+      "name": "--vkui--chat_color_other_threads_background_alpha",
+      "value": "var(--vkui--chat_color_other_threads_background_alpha, rgba(255, 255, 255, 0.02))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_other_threads_background_alpha--hover",
+      "value": "var(--vkui--chat_color_other_threads_background_alpha--hover, rgba(255, 255, 255, 0.06))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_other_threads_background_alpha--active",
+      "value": "var(--vkui--chat_color_other_threads_background_alpha--active, rgba(255, 255, 255, 0.1))"
+    }
+  },
+  "chatColorViewerOverlay": {
+    "normal": {
+      "name": "--vkui--chat_color_viewer_overlay",
+      "value": "var(--vkui--chat_color_viewer_overlay, rgba(25, 25, 26, 0.9))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_viewer_overlay--hover",
+      "value": "var(--vkui--chat_color_viewer_overlay--hover, rgba(25, 25, 26, 0.9400000000000001))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_viewer_overlay--active",
+      "value": "var(--vkui--chat_color_viewer_overlay--active, rgba(25, 25, 26, 0.98))"
+    }
+  },
+  "chatColorMediaOverlay": {
+    "normal": {
+      "name": "--vkui--chat_color_media_overlay",
+      "value": "var(--vkui--chat_color_media_overlay, rgba(0, 0, 0, 0.4))"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_media_overlay--hover",
+      "value": "var(--vkui--chat_color_media_overlay--hover, rgba(0, 0, 0, 0.44))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_media_overlay--active",
+      "value": "var(--vkui--chat_color_media_overlay--active, rgba(0, 0, 0, 0.48))"
+    }
+  },
+  "chatColorBubbleTransparent": {
+    "normal": {
+      "name": "--vkui--chat_color_bubble_transparent",
+      "value": "var(--vkui--chat_color_bubble_transparent, transparent)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_bubble_transparent--hover",
+      "value": "var(--vkui--chat_color_bubble_transparent--hover, rgba(255, 255, 255, 0.08))"
+    },
+    "active": {
+      "name": "--vkui--chat_color_bubble_transparent--active",
+      "value": "var(--vkui--chat_color_bubble_transparent--active, rgba(255, 255, 255, 0.12))"
+    }
+  },
+  "colorBubbleTransparentHover": {
+    "normal": {
+      "name": "--vkui--color_bubble_transparent_hover",
+      "value": "var(--vkui--color_bubble_transparent_hover, rgba(255, 255, 255, 0.08))"
+    },
+    "hover": {
+      "name": "--vkui--color_bubble_transparent_hover--hover",
+      "value": "var(--vkui--color_bubble_transparent_hover--hover, rgba(255, 255, 255, 0.12))"
+    },
+    "active": {
+      "name": "--vkui--color_bubble_transparent_hover--active",
+      "value": "var(--vkui--color_bubble_transparent_hover--active, rgba(255, 255, 255, 0.16))"
+    }
+  },
+  "colorBubbleTransparentActive": {
+    "normal": {
+      "name": "--vkui--color_bubble_transparent_active",
+      "value": "var(--vkui--color_bubble_transparent_active, rgba(255, 255, 255, 0.12))"
+    },
+    "hover": {
+      "name": "--vkui--color_bubble_transparent_active--hover",
+      "value": "var(--vkui--color_bubble_transparent_active--hover, rgba(255, 255, 255, 0.16))"
+    },
+    "active": {
+      "name": "--vkui--color_bubble_transparent_active--active",
+      "value": "var(--vkui--color_bubble_transparent_active--active, rgba(255, 255, 255, 0.2))"
+    }
+  },
+  "chatColorAvatarTextRed": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_red",
+      "value": "var(--vkui--chat_color_avatar_text_red, #FFE4E0)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_red--hover",
+      "value": "var(--vkui--chat_color_avatar_text_red--hover, #FFE5E1)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_red--active",
+      "value": "var(--vkui--chat_color_avatar_text_red--active, #FFE6E2)"
+    }
+  },
+  "chatColorAvatarTextOrange": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_orange",
+      "value": "var(--vkui--chat_color_avatar_text_orange, #FFF0E5)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_orange--hover",
+      "value": "var(--vkui--chat_color_avatar_text_orange--hover, #FFF1E6)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_orange--active",
+      "value": "var(--vkui--chat_color_avatar_text_orange--active, #FFF1E7)"
+    }
+  },
+  "chatColorAvatarTextPeach": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_peach",
+      "value": "var(--vkui--chat_color_avatar_text_peach, #C25B21)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_peach--hover",
+      "value": "var(--vkui--chat_color_avatar_text_peach--hover, #C4622A)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_peach--active",
+      "value": "var(--vkui--chat_color_avatar_text_peach--active, #C76833)"
+    }
+  },
+  "chatColorAvatarTextYellow": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_yellow",
+      "value": "var(--vkui--chat_color_avatar_text_yellow, #C76722)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_yellow--hover",
+      "value": "var(--vkui--chat_color_avatar_text_yellow--hover, #C96D2B)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_yellow--active",
+      "value": "var(--vkui--chat_color_avatar_text_yellow--active, #CB7334)"
+    }
+  },
+  "chatColorAvatarTextLime": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_lime",
+      "value": "var(--vkui--chat_color_avatar_text_lime, #2A9231)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_lime--hover",
+      "value": "var(--vkui--chat_color_avatar_text_lime--hover, #339639)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_lime--active",
+      "value": "var(--vkui--chat_color_avatar_text_lime--active, #3B9B41)"
+    }
+  },
+  "chatColorAvatarTextGreen": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_green",
+      "value": "var(--vkui--chat_color_avatar_text_green, #ECFEDF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_green--hover",
+      "value": "var(--vkui--chat_color_avatar_text_green--hover, #EDFEE0)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_green--active",
+      "value": "var(--vkui--chat_color_avatar_text_green--active, #EEFEE2)"
+    }
+  },
+  "chatColorAvatarTextCyan": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_cyan",
+      "value": "var(--vkui--chat_color_avatar_text_cyan, #F0FDFF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_cyan--hover",
+      "value": "var(--vkui--chat_color_avatar_text_cyan--hover, #F1FDFF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_cyan--active",
+      "value": "var(--vkui--chat_color_avatar_text_cyan--active, #F1FDFF)"
+    }
+  },
+  "chatColorAvatarTextMint": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_mint",
+      "value": "var(--vkui--chat_color_avatar_text_mint, #189686)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_mint--hover",
+      "value": "var(--vkui--chat_color_avatar_text_mint--hover, #219A8B)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_mint--active",
+      "value": "var(--vkui--chat_color_avatar_text_mint--active, #2A9E90)"
+    }
+  },
+  "chatColorAvatarTextSeagreen": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_seagreen",
+      "value": "var(--vkui--chat_color_avatar_text_seagreen, #EBFFF8)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_seagreen--hover",
+      "value": "var(--vkui--chat_color_avatar_text_seagreen--hover, #ECFFF8)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_seagreen--active",
+      "value": "var(--vkui--chat_color_avatar_text_seagreen--active, #EDFFF9)"
+    }
+  },
+  "chatColorAvatarTextSky": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_sky",
+      "value": "var(--vkui--chat_color_avatar_text_sky, #0088D6)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_sky--hover",
+      "value": "var(--vkui--chat_color_avatar_text_sky--hover, #0A8DD8)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_sky--active",
+      "value": "var(--vkui--chat_color_avatar_text_sky--active, #1492D9)"
+    }
+  },
+  "chatColorAvatarTextBlue": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_blue",
+      "value": "var(--vkui--chat_color_avatar_text_blue, #E0ECFF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_blue--hover",
+      "value": "var(--vkui--chat_color_avatar_text_blue--hover, #E1EDFF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_blue--active",
+      "value": "var(--vkui--chat_color_avatar_text_blue--active, #E2EEFF)"
+    }
+  },
+  "chatColorAvatarTextIndigo": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_indigo",
+      "value": "var(--vkui--chat_color_avatar_text_indigo, #E6E5FF)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_indigo--hover",
+      "value": "var(--vkui--chat_color_avatar_text_indigo--hover, #E7E6FF)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_indigo--active",
+      "value": "var(--vkui--chat_color_avatar_text_indigo--active, #E8E7FF)"
+    }
+  },
+  "chatColorAvatarTextViolet": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_violet",
+      "value": "var(--vkui--chat_color_avatar_text_violet, #F2EAFE)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_violet--hover",
+      "value": "var(--vkui--chat_color_avatar_text_violet--hover, #F3EBFE)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_violet--active",
+      "value": "var(--vkui--chat_color_avatar_text_violet--active, #F3ECFE)"
+    }
+  },
+  "chatColorAvatarTextLavender": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_lavender",
+      "value": "var(--vkui--chat_color_avatar_text_lavender, #874DD6)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_lavender--hover",
+      "value": "var(--vkui--chat_color_avatar_text_lavender--hover, #8C54D8)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_lavender--active",
+      "value": "var(--vkui--chat_color_avatar_text_lavender--active, #915BD9)"
+    }
+  },
+  "chatColorAvatarTextCoral": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_coral",
+      "value": "var(--vkui--chat_color_avatar_text_coral, #CD3D50)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_coral--hover",
+      "value": "var(--vkui--chat_color_avatar_text_coral--hover, #CF4557)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_coral--active",
+      "value": "var(--vkui--chat_color_avatar_text_coral--active, #D14D5E)"
+    }
+  },
+  "chatColorAvatarTextPink": {
+    "normal": {
+      "name": "--vkui--chat_color_avatar_text_pink",
+      "value": "var(--vkui--chat_color_avatar_text_pink, #C2345C)"
+    },
+    "hover": {
+      "name": "--vkui--chat_color_avatar_text_pink--hover",
+      "value": "var(--vkui--chat_color_avatar_text_pink--hover, #C43C63)"
+    },
+    "active": {
+      "name": "--vkui--chat_color_avatar_text_pink--active",
+      "value": "var(--vkui--chat_color_avatar_text_pink--active, #C74469)"
     }
   },
   "widthTouch": {
@@ -719886,16 +722036,6 @@ exports[`snapshots > workSpaceChatsDark theme > should match pixelify theme snap
     "hover": "rgba(0, 0, 0, 0.44)",
     "active": "rgba(0, 0, 0, 0.48)"
   },
-  "colorBubbleTransparentHover": {
-    "normal": "rgba(255, 255, 255, 0.08)",
-    "hover": "rgba(255, 255, 255, 0.12)",
-    "active": "rgba(255, 255, 255, 0.16)"
-  },
-  "colorBubbleTransparentActive": {
-    "normal": "rgba(255, 255, 255, 0.12)",
-    "hover": "rgba(255, 255, 255, 0.16)",
-    "active": "rgba(255, 255, 255, 0.2)"
-  },
   "colorAvatarTextRed": {
     "normal": "#FFE4E0",
     "hover": "#FFE5E1",
@@ -719972,6 +722112,266 @@ exports[`snapshots > workSpaceChatsDark theme > should match pixelify theme snap
     "active": "#D14D5E"
   },
   "colorAvatarTextPink": {
+    "normal": "#C2345C",
+    "hover": "#C43C63",
+    "active": "#C74469"
+  },
+  "chatColorTextMediumAlpha": {
+    "normal": "rgba(255, 255, 255, 0.64)",
+    "hover": "rgba(255, 255, 255, 0.68)",
+    "active": "rgba(255, 255, 255, 0.72)"
+  },
+  "chatColorIconNotificationNeutralAlpha": {
+    "normal": "rgba(250, 252, 255, 0.28)",
+    "hover": "rgba(250, 252, 255, 0.32)",
+    "active": "rgba(250, 252, 255, 0.36)"
+  },
+  "chatColorIconNotificationRed": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "chatColorIconNotificationAccent": {
+    "normal": "#5A9EFF",
+    "hover": "#61A2FF",
+    "active": "#67A6FF"
+  },
+  "chatColorBubbleBackgroundAccent": {
+    "normal": "#1C3450",
+    "hover": "#253C57",
+    "active": "#2E445E"
+  },
+  "chatColorBubbleBackgroundNeutral": {
+    "normal": "#303030",
+    "hover": "#383838",
+    "active": "#414141"
+  },
+  "chatColorBubbleHighlightAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.32)",
+    "hover": "rgba(0, 119, 255, 0.36)",
+    "active": "rgba(0, 119, 255, 0.4)"
+  },
+  "chatColorBubbleHighlightAccentThemedAlpha": {
+    "normal": "rgba(255, 255, 255, 0.12)",
+    "hover": "rgba(255, 255, 255, 0.16)",
+    "active": "rgba(255, 255, 255, 0.2)"
+  },
+  "chatColorBubbleTextRed": {
+    "normal": "#FF6464",
+    "hover": "#FF6A6A",
+    "active": "#FF7070"
+  },
+  "chatColorBubbleTextOrange": {
+    "normal": "#F68E42",
+    "hover": "#F6934A",
+    "active": "#F79751"
+  },
+  "chatColorBubbleTextPeach": {
+    "normal": "#FFB980",
+    "hover": "#FFBC85",
+    "active": "#FFBF8A"
+  },
+  "chatColorBubbleTextYellow": {
+    "normal": "#FFD65C",
+    "hover": "#FFD863",
+    "active": "#FFD969"
+  },
+  "chatColorBubbleTextLime": {
+    "normal": "#C3F07F",
+    "hover": "#C5F184",
+    "active": "#C8F189"
+  },
+  "chatColorBubbleTextGreen": {
+    "normal": "#43CC4C",
+    "hover": "#4BCE53",
+    "active": "#52D05A"
+  },
+  "chatColorBubbleTextCyan": {
+    "normal": "#22CEEC",
+    "hover": "#2BD0ED",
+    "active": "#34D2EE"
+  },
+  "chatColorBubbleTextMint": {
+    "normal": "#7BEADB",
+    "hover": "#80EBDC",
+    "active": "#86ECDE"
+  },
+  "chatColorBubbleTextSeagreen": {
+    "normal": "#42D7A5",
+    "hover": "#4AD9A9",
+    "active": "#51DAAC"
+  },
+  "chatColorBubbleTextSky": {
+    "normal": "#9EDBFF",
+    "hover": "#A2DCFF",
+    "active": "#A6DEFF"
+  },
+  "chatColorBubbleTextBlue": {
+    "normal": "#629FFF",
+    "hover": "#68A3FF",
+    "active": "#6FA7FF"
+  },
+  "chatColorBubbleTextIndigo": {
+    "normal": "#8E89FF",
+    "hover": "#938EFF",
+    "active": "#9792FF"
+  },
+  "chatColorBubbleTextViolet": {
+    "normal": "#B884FF",
+    "hover": "#BB89FF",
+    "active": "#BE8EFF"
+  },
+  "chatColorBubbleTextLavender": {
+    "normal": "#D3B2FF",
+    "hover": "#D5B5FF",
+    "active": "#D7B8FF"
+  },
+  "chatColorBubbleTextCoral": {
+    "normal": "#FEA4A4",
+    "hover": "#FEA8A8",
+    "active": "#FEABAB"
+  },
+  "chatColorBubbleTextPink": {
+    "normal": "#FFBFDC",
+    "hover": "#FFC2DD",
+    "active": "#FFC4DF"
+  },
+  "chatColorOtherTertiaryAlpha": {
+    "normal": "rgba(255, 255, 255, 0.04)",
+    "hover": "rgba(255, 255, 255, 0.08)",
+    "active": "rgba(255, 255, 255, 0.12)"
+  },
+  "chatColorOtherPullBackgroundAccentAlpha": {
+    "normal": "rgba(255, 255, 255, 0.08)",
+    "hover": "rgba(255, 255, 255, 0.12)",
+    "active": "rgba(255, 255, 255, 0.16)"
+  },
+  "chatColorOtherPullProgressAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.24)",
+    "hover": "rgba(0, 119, 255, 0.28)",
+    "active": "rgba(0, 119, 255, 0.32)"
+  },
+  "chatColorOtherBackgroundBlurAlpha": {
+    "normal": "rgba(255, 255, 255, 0.01)",
+    "hover": "rgba(255, 255, 255, 0.05)",
+    "active": "rgba(255, 255, 255, 0.09)"
+  },
+  "chatColorOtherBackgroundMediaAlpha": {
+    "normal": "rgba(255, 255, 255, 0.08)",
+    "hover": "rgba(255, 255, 255, 0.12)",
+    "active": "rgba(255, 255, 255, 0.16)"
+  },
+  "chatColorOtherHighlight": {
+    "normal": "#6C4E00",
+    "hover": "#72550A",
+    "active": "#785C14"
+  },
+  "chatColorOtherThreadsBackgroundAlpha": {
+    "normal": "rgba(255, 255, 255, 0.02)",
+    "hover": "rgba(255, 255, 255, 0.06)",
+    "active": "rgba(255, 255, 255, 0.1)"
+  },
+  "chatColorViewerOverlay": {
+    "normal": "rgba(25, 25, 26, 0.9)",
+    "hover": "rgba(25, 25, 26, 0.9400000000000001)",
+    "active": "rgba(25, 25, 26, 0.98)"
+  },
+  "chatColorMediaOverlay": {
+    "normal": "rgba(0, 0, 0, 0.4)",
+    "hover": "rgba(0, 0, 0, 0.44)",
+    "active": "rgba(0, 0, 0, 0.48)"
+  },
+  "chatColorBubbleTransparent": {
+    "normal": "transparent",
+    "hover": "rgba(255, 255, 255, 0.08)",
+    "active": "rgba(255, 255, 255, 0.12)"
+  },
+  "colorBubbleTransparentHover": {
+    "normal": "rgba(255, 255, 255, 0.08)",
+    "hover": "rgba(255, 255, 255, 0.12)",
+    "active": "rgba(255, 255, 255, 0.16)"
+  },
+  "colorBubbleTransparentActive": {
+    "normal": "rgba(255, 255, 255, 0.12)",
+    "hover": "rgba(255, 255, 255, 0.16)",
+    "active": "rgba(255, 255, 255, 0.2)"
+  },
+  "chatColorAvatarTextRed": {
+    "normal": "#FFE4E0",
+    "hover": "#FFE5E1",
+    "active": "#FFE6E2"
+  },
+  "chatColorAvatarTextOrange": {
+    "normal": "#FFF0E5",
+    "hover": "#FFF1E6",
+    "active": "#FFF1E7"
+  },
+  "chatColorAvatarTextPeach": {
+    "normal": "#C25B21",
+    "hover": "#C4622A",
+    "active": "#C76833"
+  },
+  "chatColorAvatarTextYellow": {
+    "normal": "#C76722",
+    "hover": "#C96D2B",
+    "active": "#CB7334"
+  },
+  "chatColorAvatarTextLime": {
+    "normal": "#2A9231",
+    "hover": "#339639",
+    "active": "#3B9B41"
+  },
+  "chatColorAvatarTextGreen": {
+    "normal": "#ECFEDF",
+    "hover": "#EDFEE0",
+    "active": "#EEFEE2"
+  },
+  "chatColorAvatarTextCyan": {
+    "normal": "#F0FDFF",
+    "hover": "#F1FDFF",
+    "active": "#F1FDFF"
+  },
+  "chatColorAvatarTextMint": {
+    "normal": "#189686",
+    "hover": "#219A8B",
+    "active": "#2A9E90"
+  },
+  "chatColorAvatarTextSeagreen": {
+    "normal": "#EBFFF8",
+    "hover": "#ECFFF8",
+    "active": "#EDFFF9"
+  },
+  "chatColorAvatarTextSky": {
+    "normal": "#0088D6",
+    "hover": "#0A8DD8",
+    "active": "#1492D9"
+  },
+  "chatColorAvatarTextBlue": {
+    "normal": "#E0ECFF",
+    "hover": "#E1EDFF",
+    "active": "#E2EEFF"
+  },
+  "chatColorAvatarTextIndigo": {
+    "normal": "#E6E5FF",
+    "hover": "#E7E6FF",
+    "active": "#E8E7FF"
+  },
+  "chatColorAvatarTextViolet": {
+    "normal": "#F2EAFE",
+    "hover": "#F3EBFE",
+    "active": "#F3ECFE"
+  },
+  "chatColorAvatarTextLavender": {
+    "normal": "#874DD6",
+    "hover": "#8C54D8",
+    "active": "#915BD9"
+  },
+  "chatColorAvatarTextCoral": {
+    "normal": "#CD3D50",
+    "hover": "#CF4557",
+    "active": "#D14D5E"
+  },
+  "chatColorAvatarTextPink": {
     "normal": "#C2345C",
     "hover": "#C43C63",
     "active": "#C74469"
@@ -721797,16 +724197,6 @@ exports[`snapshots > workSpaceChatsDark theme > should match pseudo theme from C
     "hover": "var(--vkui--color_media_overlay--hover, rgba(0, 0, 0, 0.44))",
     "active": "var(--vkui--color_media_overlay--active, rgba(0, 0, 0, 0.48))"
   },
-  "colorBubbleTransparentHover": {
-    "normal": "var(--vkui--color_bubble_transparent_hover, rgba(255, 255, 255, 0.08))",
-    "hover": "var(--vkui--color_bubble_transparent_hover--hover, rgba(255, 255, 255, 0.12))",
-    "active": "var(--vkui--color_bubble_transparent_hover--active, rgba(255, 255, 255, 0.16))"
-  },
-  "colorBubbleTransparentActive": {
-    "normal": "var(--vkui--color_bubble_transparent_active, rgba(255, 255, 255, 0.12))",
-    "hover": "var(--vkui--color_bubble_transparent_active--hover, rgba(255, 255, 255, 0.16))",
-    "active": "var(--vkui--color_bubble_transparent_active--active, rgba(255, 255, 255, 0.2))"
-  },
   "colorAvatarTextRed": {
     "normal": "var(--vkui--color_avatar_text_red, #FFE4E0)",
     "hover": "var(--vkui--color_avatar_text_red--hover, #FFE5E1)",
@@ -721886,6 +724276,266 @@ exports[`snapshots > workSpaceChatsDark theme > should match pseudo theme from C
     "normal": "var(--vkui--color_avatar_text_pink, #C2345C)",
     "hover": "var(--vkui--color_avatar_text_pink--hover, #C43C63)",
     "active": "var(--vkui--color_avatar_text_pink--active, #C74469)"
+  },
+  "chatColorTextMediumAlpha": {
+    "normal": "var(--vkui--chat_color_text_medium_alpha, rgba(255, 255, 255, 0.64))",
+    "hover": "var(--vkui--chat_color_text_medium_alpha--hover, rgba(255, 255, 255, 0.68))",
+    "active": "var(--vkui--chat_color_text_medium_alpha--active, rgba(255, 255, 255, 0.72))"
+  },
+  "chatColorIconNotificationNeutralAlpha": {
+    "normal": "var(--vkui--chat_color_icon_notification_neutral_alpha, rgba(250, 252, 255, 0.28))",
+    "hover": "var(--vkui--chat_color_icon_notification_neutral_alpha--hover, rgba(250, 252, 255, 0.32))",
+    "active": "var(--vkui--chat_color_icon_notification_neutral_alpha--active, rgba(250, 252, 255, 0.36))"
+  },
+  "chatColorIconNotificationRed": {
+    "normal": "var(--vkui--chat_color_icon_notification_red, #FF5C5C)",
+    "hover": "var(--vkui--chat_color_icon_notification_red--hover, #FF6363)",
+    "active": "var(--vkui--chat_color_icon_notification_red--active, #FF6969)"
+  },
+  "chatColorIconNotificationAccent": {
+    "normal": "var(--vkui--chat_color_icon_notification_accent, #5A9EFF)",
+    "hover": "var(--vkui--chat_color_icon_notification_accent--hover, #61A2FF)",
+    "active": "var(--vkui--chat_color_icon_notification_accent--active, #67A6FF)"
+  },
+  "chatColorBubbleBackgroundAccent": {
+    "normal": "var(--vkui--chat_color_bubble_background_accent, #1C3450)",
+    "hover": "var(--vkui--chat_color_bubble_background_accent--hover, #253C57)",
+    "active": "var(--vkui--chat_color_bubble_background_accent--active, #2E445E)"
+  },
+  "chatColorBubbleBackgroundNeutral": {
+    "normal": "var(--vkui--chat_color_bubble_background_neutral, #303030)",
+    "hover": "var(--vkui--chat_color_bubble_background_neutral--hover, #383838)",
+    "active": "var(--vkui--chat_color_bubble_background_neutral--active, #414141)"
+  },
+  "chatColorBubbleHighlightAccentAlpha": {
+    "normal": "var(--vkui--chat_color_bubble_highlight_accent_alpha, rgba(0, 119, 255, 0.32))",
+    "hover": "var(--vkui--chat_color_bubble_highlight_accent_alpha--hover, rgba(0, 119, 255, 0.36))",
+    "active": "var(--vkui--chat_color_bubble_highlight_accent_alpha--active, rgba(0, 119, 255, 0.4))"
+  },
+  "chatColorBubbleHighlightAccentThemedAlpha": {
+    "normal": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha, rgba(255, 255, 255, 0.12))",
+    "hover": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha--hover, rgba(255, 255, 255, 0.16))",
+    "active": "var(--vkui--chat_color_bubble_highlight_accent_themed_alpha--active, rgba(255, 255, 255, 0.2))"
+  },
+  "chatColorBubbleTextRed": {
+    "normal": "var(--vkui--chat_color_bubble_text_red, #FF6464)",
+    "hover": "var(--vkui--chat_color_bubble_text_red--hover, #FF6A6A)",
+    "active": "var(--vkui--chat_color_bubble_text_red--active, #FF7070)"
+  },
+  "chatColorBubbleTextOrange": {
+    "normal": "var(--vkui--chat_color_bubble_text_orange, #F68E42)",
+    "hover": "var(--vkui--chat_color_bubble_text_orange--hover, #F6934A)",
+    "active": "var(--vkui--chat_color_bubble_text_orange--active, #F79751)"
+  },
+  "chatColorBubbleTextPeach": {
+    "normal": "var(--vkui--chat_color_bubble_text_peach, #FFB980)",
+    "hover": "var(--vkui--chat_color_bubble_text_peach--hover, #FFBC85)",
+    "active": "var(--vkui--chat_color_bubble_text_peach--active, #FFBF8A)"
+  },
+  "chatColorBubbleTextYellow": {
+    "normal": "var(--vkui--chat_color_bubble_text_yellow, #FFD65C)",
+    "hover": "var(--vkui--chat_color_bubble_text_yellow--hover, #FFD863)",
+    "active": "var(--vkui--chat_color_bubble_text_yellow--active, #FFD969)"
+  },
+  "chatColorBubbleTextLime": {
+    "normal": "var(--vkui--chat_color_bubble_text_lime, #C3F07F)",
+    "hover": "var(--vkui--chat_color_bubble_text_lime--hover, #C5F184)",
+    "active": "var(--vkui--chat_color_bubble_text_lime--active, #C8F189)"
+  },
+  "chatColorBubbleTextGreen": {
+    "normal": "var(--vkui--chat_color_bubble_text_green, #43CC4C)",
+    "hover": "var(--vkui--chat_color_bubble_text_green--hover, #4BCE53)",
+    "active": "var(--vkui--chat_color_bubble_text_green--active, #52D05A)"
+  },
+  "chatColorBubbleTextCyan": {
+    "normal": "var(--vkui--chat_color_bubble_text_cyan, #22CEEC)",
+    "hover": "var(--vkui--chat_color_bubble_text_cyan--hover, #2BD0ED)",
+    "active": "var(--vkui--chat_color_bubble_text_cyan--active, #34D2EE)"
+  },
+  "chatColorBubbleTextMint": {
+    "normal": "var(--vkui--chat_color_bubble_text_mint, #7BEADB)",
+    "hover": "var(--vkui--chat_color_bubble_text_mint--hover, #80EBDC)",
+    "active": "var(--vkui--chat_color_bubble_text_mint--active, #86ECDE)"
+  },
+  "chatColorBubbleTextSeagreen": {
+    "normal": "var(--vkui--chat_color_bubble_text_seagreen, #42D7A5)",
+    "hover": "var(--vkui--chat_color_bubble_text_seagreen--hover, #4AD9A9)",
+    "active": "var(--vkui--chat_color_bubble_text_seagreen--active, #51DAAC)"
+  },
+  "chatColorBubbleTextSky": {
+    "normal": "var(--vkui--chat_color_bubble_text_sky, #9EDBFF)",
+    "hover": "var(--vkui--chat_color_bubble_text_sky--hover, #A2DCFF)",
+    "active": "var(--vkui--chat_color_bubble_text_sky--active, #A6DEFF)"
+  },
+  "chatColorBubbleTextBlue": {
+    "normal": "var(--vkui--chat_color_bubble_text_blue, #629FFF)",
+    "hover": "var(--vkui--chat_color_bubble_text_blue--hover, #68A3FF)",
+    "active": "var(--vkui--chat_color_bubble_text_blue--active, #6FA7FF)"
+  },
+  "chatColorBubbleTextIndigo": {
+    "normal": "var(--vkui--chat_color_bubble_text_indigo, #8E89FF)",
+    "hover": "var(--vkui--chat_color_bubble_text_indigo--hover, #938EFF)",
+    "active": "var(--vkui--chat_color_bubble_text_indigo--active, #9792FF)"
+  },
+  "chatColorBubbleTextViolet": {
+    "normal": "var(--vkui--chat_color_bubble_text_violet, #B884FF)",
+    "hover": "var(--vkui--chat_color_bubble_text_violet--hover, #BB89FF)",
+    "active": "var(--vkui--chat_color_bubble_text_violet--active, #BE8EFF)"
+  },
+  "chatColorBubbleTextLavender": {
+    "normal": "var(--vkui--chat_color_bubble_text_lavender, #D3B2FF)",
+    "hover": "var(--vkui--chat_color_bubble_text_lavender--hover, #D5B5FF)",
+    "active": "var(--vkui--chat_color_bubble_text_lavender--active, #D7B8FF)"
+  },
+  "chatColorBubbleTextCoral": {
+    "normal": "var(--vkui--chat_color_bubble_text_coral, #FEA4A4)",
+    "hover": "var(--vkui--chat_color_bubble_text_coral--hover, #FEA8A8)",
+    "active": "var(--vkui--chat_color_bubble_text_coral--active, #FEABAB)"
+  },
+  "chatColorBubbleTextPink": {
+    "normal": "var(--vkui--chat_color_bubble_text_pink, #FFBFDC)",
+    "hover": "var(--vkui--chat_color_bubble_text_pink--hover, #FFC2DD)",
+    "active": "var(--vkui--chat_color_bubble_text_pink--active, #FFC4DF)"
+  },
+  "chatColorOtherTertiaryAlpha": {
+    "normal": "var(--vkui--chat_color_other_tertiary_alpha, rgba(255, 255, 255, 0.04))",
+    "hover": "var(--vkui--chat_color_other_tertiary_alpha--hover, rgba(255, 255, 255, 0.08))",
+    "active": "var(--vkui--chat_color_other_tertiary_alpha--active, rgba(255, 255, 255, 0.12))"
+  },
+  "chatColorOtherPullBackgroundAccentAlpha": {
+    "normal": "var(--vkui--chat_color_other_pull_background_accent_alpha, rgba(255, 255, 255, 0.08))",
+    "hover": "var(--vkui--chat_color_other_pull_background_accent_alpha--hover, rgba(255, 255, 255, 0.12))",
+    "active": "var(--vkui--chat_color_other_pull_background_accent_alpha--active, rgba(255, 255, 255, 0.16))"
+  },
+  "chatColorOtherPullProgressAccentAlpha": {
+    "normal": "var(--vkui--chat_color_other_pull_progress_accent_alpha, rgba(0, 119, 255, 0.24))",
+    "hover": "var(--vkui--chat_color_other_pull_progress_accent_alpha--hover, rgba(0, 119, 255, 0.28))",
+    "active": "var(--vkui--chat_color_other_pull_progress_accent_alpha--active, rgba(0, 119, 255, 0.32))"
+  },
+  "chatColorOtherBackgroundBlurAlpha": {
+    "normal": "var(--vkui--chat_color_other_background_blur_alpha, rgba(255, 255, 255, 0.01))",
+    "hover": "var(--vkui--chat_color_other_background_blur_alpha--hover, rgba(255, 255, 255, 0.05))",
+    "active": "var(--vkui--chat_color_other_background_blur_alpha--active, rgba(255, 255, 255, 0.09))"
+  },
+  "chatColorOtherBackgroundMediaAlpha": {
+    "normal": "var(--vkui--chat_color_other_background_media_alpha, rgba(255, 255, 255, 0.08))",
+    "hover": "var(--vkui--chat_color_other_background_media_alpha--hover, rgba(255, 255, 255, 0.12))",
+    "active": "var(--vkui--chat_color_other_background_media_alpha--active, rgba(255, 255, 255, 0.16))"
+  },
+  "chatColorOtherHighlight": {
+    "normal": "var(--vkui--chat_color_other_highlight, #6C4E00)",
+    "hover": "var(--vkui--chat_color_other_highlight--hover, #72550A)",
+    "active": "var(--vkui--chat_color_other_highlight--active, #785C14)"
+  },
+  "chatColorOtherThreadsBackgroundAlpha": {
+    "normal": "var(--vkui--chat_color_other_threads_background_alpha, rgba(255, 255, 255, 0.02))",
+    "hover": "var(--vkui--chat_color_other_threads_background_alpha--hover, rgba(255, 255, 255, 0.06))",
+    "active": "var(--vkui--chat_color_other_threads_background_alpha--active, rgba(255, 255, 255, 0.1))"
+  },
+  "chatColorViewerOverlay": {
+    "normal": "var(--vkui--chat_color_viewer_overlay, rgba(25, 25, 26, 0.9))",
+    "hover": "var(--vkui--chat_color_viewer_overlay--hover, rgba(25, 25, 26, 0.9400000000000001))",
+    "active": "var(--vkui--chat_color_viewer_overlay--active, rgba(25, 25, 26, 0.98))"
+  },
+  "chatColorMediaOverlay": {
+    "normal": "var(--vkui--chat_color_media_overlay, rgba(0, 0, 0, 0.4))",
+    "hover": "var(--vkui--chat_color_media_overlay--hover, rgba(0, 0, 0, 0.44))",
+    "active": "var(--vkui--chat_color_media_overlay--active, rgba(0, 0, 0, 0.48))"
+  },
+  "chatColorBubbleTransparent": {
+    "normal": "var(--vkui--chat_color_bubble_transparent, transparent)",
+    "hover": "var(--vkui--chat_color_bubble_transparent--hover, rgba(255, 255, 255, 0.08))",
+    "active": "var(--vkui--chat_color_bubble_transparent--active, rgba(255, 255, 255, 0.12))"
+  },
+  "colorBubbleTransparentHover": {
+    "normal": "var(--vkui--color_bubble_transparent_hover, rgba(255, 255, 255, 0.08))",
+    "hover": "var(--vkui--color_bubble_transparent_hover--hover, rgba(255, 255, 255, 0.12))",
+    "active": "var(--vkui--color_bubble_transparent_hover--active, rgba(255, 255, 255, 0.16))"
+  },
+  "colorBubbleTransparentActive": {
+    "normal": "var(--vkui--color_bubble_transparent_active, rgba(255, 255, 255, 0.12))",
+    "hover": "var(--vkui--color_bubble_transparent_active--hover, rgba(255, 255, 255, 0.16))",
+    "active": "var(--vkui--color_bubble_transparent_active--active, rgba(255, 255, 255, 0.2))"
+  },
+  "chatColorAvatarTextRed": {
+    "normal": "var(--vkui--chat_color_avatar_text_red, #FFE4E0)",
+    "hover": "var(--vkui--chat_color_avatar_text_red--hover, #FFE5E1)",
+    "active": "var(--vkui--chat_color_avatar_text_red--active, #FFE6E2)"
+  },
+  "chatColorAvatarTextOrange": {
+    "normal": "var(--vkui--chat_color_avatar_text_orange, #FFF0E5)",
+    "hover": "var(--vkui--chat_color_avatar_text_orange--hover, #FFF1E6)",
+    "active": "var(--vkui--chat_color_avatar_text_orange--active, #FFF1E7)"
+  },
+  "chatColorAvatarTextPeach": {
+    "normal": "var(--vkui--chat_color_avatar_text_peach, #C25B21)",
+    "hover": "var(--vkui--chat_color_avatar_text_peach--hover, #C4622A)",
+    "active": "var(--vkui--chat_color_avatar_text_peach--active, #C76833)"
+  },
+  "chatColorAvatarTextYellow": {
+    "normal": "var(--vkui--chat_color_avatar_text_yellow, #C76722)",
+    "hover": "var(--vkui--chat_color_avatar_text_yellow--hover, #C96D2B)",
+    "active": "var(--vkui--chat_color_avatar_text_yellow--active, #CB7334)"
+  },
+  "chatColorAvatarTextLime": {
+    "normal": "var(--vkui--chat_color_avatar_text_lime, #2A9231)",
+    "hover": "var(--vkui--chat_color_avatar_text_lime--hover, #339639)",
+    "active": "var(--vkui--chat_color_avatar_text_lime--active, #3B9B41)"
+  },
+  "chatColorAvatarTextGreen": {
+    "normal": "var(--vkui--chat_color_avatar_text_green, #ECFEDF)",
+    "hover": "var(--vkui--chat_color_avatar_text_green--hover, #EDFEE0)",
+    "active": "var(--vkui--chat_color_avatar_text_green--active, #EEFEE2)"
+  },
+  "chatColorAvatarTextCyan": {
+    "normal": "var(--vkui--chat_color_avatar_text_cyan, #F0FDFF)",
+    "hover": "var(--vkui--chat_color_avatar_text_cyan--hover, #F1FDFF)",
+    "active": "var(--vkui--chat_color_avatar_text_cyan--active, #F1FDFF)"
+  },
+  "chatColorAvatarTextMint": {
+    "normal": "var(--vkui--chat_color_avatar_text_mint, #189686)",
+    "hover": "var(--vkui--chat_color_avatar_text_mint--hover, #219A8B)",
+    "active": "var(--vkui--chat_color_avatar_text_mint--active, #2A9E90)"
+  },
+  "chatColorAvatarTextSeagreen": {
+    "normal": "var(--vkui--chat_color_avatar_text_seagreen, #EBFFF8)",
+    "hover": "var(--vkui--chat_color_avatar_text_seagreen--hover, #ECFFF8)",
+    "active": "var(--vkui--chat_color_avatar_text_seagreen--active, #EDFFF9)"
+  },
+  "chatColorAvatarTextSky": {
+    "normal": "var(--vkui--chat_color_avatar_text_sky, #0088D6)",
+    "hover": "var(--vkui--chat_color_avatar_text_sky--hover, #0A8DD8)",
+    "active": "var(--vkui--chat_color_avatar_text_sky--active, #1492D9)"
+  },
+  "chatColorAvatarTextBlue": {
+    "normal": "var(--vkui--chat_color_avatar_text_blue, #E0ECFF)",
+    "hover": "var(--vkui--chat_color_avatar_text_blue--hover, #E1EDFF)",
+    "active": "var(--vkui--chat_color_avatar_text_blue--active, #E2EEFF)"
+  },
+  "chatColorAvatarTextIndigo": {
+    "normal": "var(--vkui--chat_color_avatar_text_indigo, #E6E5FF)",
+    "hover": "var(--vkui--chat_color_avatar_text_indigo--hover, #E7E6FF)",
+    "active": "var(--vkui--chat_color_avatar_text_indigo--active, #E8E7FF)"
+  },
+  "chatColorAvatarTextViolet": {
+    "normal": "var(--vkui--chat_color_avatar_text_violet, #F2EAFE)",
+    "hover": "var(--vkui--chat_color_avatar_text_violet--hover, #F3EBFE)",
+    "active": "var(--vkui--chat_color_avatar_text_violet--active, #F3ECFE)"
+  },
+  "chatColorAvatarTextLavender": {
+    "normal": "var(--vkui--chat_color_avatar_text_lavender, #874DD6)",
+    "hover": "var(--vkui--chat_color_avatar_text_lavender--hover, #8C54D8)",
+    "active": "var(--vkui--chat_color_avatar_text_lavender--active, #915BD9)"
+  },
+  "chatColorAvatarTextCoral": {
+    "normal": "var(--vkui--chat_color_avatar_text_coral, #CD3D50)",
+    "hover": "var(--vkui--chat_color_avatar_text_coral--hover, #CF4557)",
+    "active": "var(--vkui--chat_color_avatar_text_coral--active, #D14D5E)"
+  },
+  "chatColorAvatarTextPink": {
+    "normal": "var(--vkui--chat_color_avatar_text_pink, #C2345C)",
+    "hover": "var(--vkui--chat_color_avatar_text_pink--hover, #C43C63)",
+    "active": "var(--vkui--chat_color_avatar_text_pink--active, #C74469)"
   },
   "widthTouch": "var(--vkui--width_touch, \\"(max-width: 767px)\\")",
   "widthToTouch": "var(--vkui--width_to_touch, \\"(max-width: 767px)\\")",
@@ -723708,16 +726358,6 @@ exports[`snapshots > workSpaceChatsDark theme > should match root theme snapshot
     "hover": "rgba(0, 0, 0, 0.44)",
     "active": "rgba(0, 0, 0, 0.48)"
   },
-  "colorBubbleTransparentHover": {
-    "normal": "rgba(255, 255, 255, 0.08)",
-    "hover": "rgba(255, 255, 255, 0.12)",
-    "active": "rgba(255, 255, 255, 0.16)"
-  },
-  "colorBubbleTransparentActive": {
-    "normal": "rgba(255, 255, 255, 0.12)",
-    "hover": "rgba(255, 255, 255, 0.16)",
-    "active": "rgba(255, 255, 255, 0.2)"
-  },
   "colorAvatarTextRed": {
     "normal": "#FFE4E0",
     "hover": "#FFE5E1",
@@ -723794,6 +726434,266 @@ exports[`snapshots > workSpaceChatsDark theme > should match root theme snapshot
     "active": "#D14D5E"
   },
   "colorAvatarTextPink": {
+    "normal": "#C2345C",
+    "hover": "#C43C63",
+    "active": "#C74469"
+  },
+  "chatColorTextMediumAlpha": {
+    "normal": "rgba(255, 255, 255, 0.64)",
+    "hover": "rgba(255, 255, 255, 0.68)",
+    "active": "rgba(255, 255, 255, 0.72)"
+  },
+  "chatColorIconNotificationNeutralAlpha": {
+    "normal": "rgba(250, 252, 255, 0.28)",
+    "hover": "rgba(250, 252, 255, 0.32)",
+    "active": "rgba(250, 252, 255, 0.36)"
+  },
+  "chatColorIconNotificationRed": {
+    "normal": "#FF5C5C",
+    "hover": "#FF6363",
+    "active": "#FF6969"
+  },
+  "chatColorIconNotificationAccent": {
+    "normal": "#5A9EFF",
+    "hover": "#61A2FF",
+    "active": "#67A6FF"
+  },
+  "chatColorBubbleBackgroundAccent": {
+    "normal": "#1C3450",
+    "hover": "#253C57",
+    "active": "#2E445E"
+  },
+  "chatColorBubbleBackgroundNeutral": {
+    "normal": "#303030",
+    "hover": "#383838",
+    "active": "#414141"
+  },
+  "chatColorBubbleHighlightAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.32)",
+    "hover": "rgba(0, 119, 255, 0.36)",
+    "active": "rgba(0, 119, 255, 0.4)"
+  },
+  "chatColorBubbleHighlightAccentThemedAlpha": {
+    "normal": "rgba(255, 255, 255, 0.12)",
+    "hover": "rgba(255, 255, 255, 0.16)",
+    "active": "rgba(255, 255, 255, 0.2)"
+  },
+  "chatColorBubbleTextRed": {
+    "normal": "#FF6464",
+    "hover": "#FF6A6A",
+    "active": "#FF7070"
+  },
+  "chatColorBubbleTextOrange": {
+    "normal": "#F68E42",
+    "hover": "#F6934A",
+    "active": "#F79751"
+  },
+  "chatColorBubbleTextPeach": {
+    "normal": "#FFB980",
+    "hover": "#FFBC85",
+    "active": "#FFBF8A"
+  },
+  "chatColorBubbleTextYellow": {
+    "normal": "#FFD65C",
+    "hover": "#FFD863",
+    "active": "#FFD969"
+  },
+  "chatColorBubbleTextLime": {
+    "normal": "#C3F07F",
+    "hover": "#C5F184",
+    "active": "#C8F189"
+  },
+  "chatColorBubbleTextGreen": {
+    "normal": "#43CC4C",
+    "hover": "#4BCE53",
+    "active": "#52D05A"
+  },
+  "chatColorBubbleTextCyan": {
+    "normal": "#22CEEC",
+    "hover": "#2BD0ED",
+    "active": "#34D2EE"
+  },
+  "chatColorBubbleTextMint": {
+    "normal": "#7BEADB",
+    "hover": "#80EBDC",
+    "active": "#86ECDE"
+  },
+  "chatColorBubbleTextSeagreen": {
+    "normal": "#42D7A5",
+    "hover": "#4AD9A9",
+    "active": "#51DAAC"
+  },
+  "chatColorBubbleTextSky": {
+    "normal": "#9EDBFF",
+    "hover": "#A2DCFF",
+    "active": "#A6DEFF"
+  },
+  "chatColorBubbleTextBlue": {
+    "normal": "#629FFF",
+    "hover": "#68A3FF",
+    "active": "#6FA7FF"
+  },
+  "chatColorBubbleTextIndigo": {
+    "normal": "#8E89FF",
+    "hover": "#938EFF",
+    "active": "#9792FF"
+  },
+  "chatColorBubbleTextViolet": {
+    "normal": "#B884FF",
+    "hover": "#BB89FF",
+    "active": "#BE8EFF"
+  },
+  "chatColorBubbleTextLavender": {
+    "normal": "#D3B2FF",
+    "hover": "#D5B5FF",
+    "active": "#D7B8FF"
+  },
+  "chatColorBubbleTextCoral": {
+    "normal": "#FEA4A4",
+    "hover": "#FEA8A8",
+    "active": "#FEABAB"
+  },
+  "chatColorBubbleTextPink": {
+    "normal": "#FFBFDC",
+    "hover": "#FFC2DD",
+    "active": "#FFC4DF"
+  },
+  "chatColorOtherTertiaryAlpha": {
+    "normal": "rgba(255, 255, 255, 0.04)",
+    "hover": "rgba(255, 255, 255, 0.08)",
+    "active": "rgba(255, 255, 255, 0.12)"
+  },
+  "chatColorOtherPullBackgroundAccentAlpha": {
+    "normal": "rgba(255, 255, 255, 0.08)",
+    "hover": "rgba(255, 255, 255, 0.12)",
+    "active": "rgba(255, 255, 255, 0.16)"
+  },
+  "chatColorOtherPullProgressAccentAlpha": {
+    "normal": "rgba(0, 119, 255, 0.24)",
+    "hover": "rgba(0, 119, 255, 0.28)",
+    "active": "rgba(0, 119, 255, 0.32)"
+  },
+  "chatColorOtherBackgroundBlurAlpha": {
+    "normal": "rgba(255, 255, 255, 0.01)",
+    "hover": "rgba(255, 255, 255, 0.05)",
+    "active": "rgba(255, 255, 255, 0.09)"
+  },
+  "chatColorOtherBackgroundMediaAlpha": {
+    "normal": "rgba(255, 255, 255, 0.08)",
+    "hover": "rgba(255, 255, 255, 0.12)",
+    "active": "rgba(255, 255, 255, 0.16)"
+  },
+  "chatColorOtherHighlight": {
+    "normal": "#6C4E00",
+    "hover": "#72550A",
+    "active": "#785C14"
+  },
+  "chatColorOtherThreadsBackgroundAlpha": {
+    "normal": "rgba(255, 255, 255, 0.02)",
+    "hover": "rgba(255, 255, 255, 0.06)",
+    "active": "rgba(255, 255, 255, 0.1)"
+  },
+  "chatColorViewerOverlay": {
+    "normal": "rgba(25, 25, 26, 0.9)",
+    "hover": "rgba(25, 25, 26, 0.9400000000000001)",
+    "active": "rgba(25, 25, 26, 0.98)"
+  },
+  "chatColorMediaOverlay": {
+    "normal": "rgba(0, 0, 0, 0.4)",
+    "hover": "rgba(0, 0, 0, 0.44)",
+    "active": "rgba(0, 0, 0, 0.48)"
+  },
+  "chatColorBubbleTransparent": {
+    "normal": "transparent",
+    "hover": "rgba(255, 255, 255, 0.08)",
+    "active": "rgba(255, 255, 255, 0.12)"
+  },
+  "colorBubbleTransparentHover": {
+    "normal": "rgba(255, 255, 255, 0.08)",
+    "hover": "rgba(255, 255, 255, 0.12)",
+    "active": "rgba(255, 255, 255, 0.16)"
+  },
+  "colorBubbleTransparentActive": {
+    "normal": "rgba(255, 255, 255, 0.12)",
+    "hover": "rgba(255, 255, 255, 0.16)",
+    "active": "rgba(255, 255, 255, 0.2)"
+  },
+  "chatColorAvatarTextRed": {
+    "normal": "#FFE4E0",
+    "hover": "#FFE5E1",
+    "active": "#FFE6E2"
+  },
+  "chatColorAvatarTextOrange": {
+    "normal": "#FFF0E5",
+    "hover": "#FFF1E6",
+    "active": "#FFF1E7"
+  },
+  "chatColorAvatarTextPeach": {
+    "normal": "#C25B21",
+    "hover": "#C4622A",
+    "active": "#C76833"
+  },
+  "chatColorAvatarTextYellow": {
+    "normal": "#C76722",
+    "hover": "#C96D2B",
+    "active": "#CB7334"
+  },
+  "chatColorAvatarTextLime": {
+    "normal": "#2A9231",
+    "hover": "#339639",
+    "active": "#3B9B41"
+  },
+  "chatColorAvatarTextGreen": {
+    "normal": "#ECFEDF",
+    "hover": "#EDFEE0",
+    "active": "#EEFEE2"
+  },
+  "chatColorAvatarTextCyan": {
+    "normal": "#F0FDFF",
+    "hover": "#F1FDFF",
+    "active": "#F1FDFF"
+  },
+  "chatColorAvatarTextMint": {
+    "normal": "#189686",
+    "hover": "#219A8B",
+    "active": "#2A9E90"
+  },
+  "chatColorAvatarTextSeagreen": {
+    "normal": "#EBFFF8",
+    "hover": "#ECFFF8",
+    "active": "#EDFFF9"
+  },
+  "chatColorAvatarTextSky": {
+    "normal": "#0088D6",
+    "hover": "#0A8DD8",
+    "active": "#1492D9"
+  },
+  "chatColorAvatarTextBlue": {
+    "normal": "#E0ECFF",
+    "hover": "#E1EDFF",
+    "active": "#E2EEFF"
+  },
+  "chatColorAvatarTextIndigo": {
+    "normal": "#E6E5FF",
+    "hover": "#E7E6FF",
+    "active": "#E8E7FF"
+  },
+  "chatColorAvatarTextViolet": {
+    "normal": "#F2EAFE",
+    "hover": "#F3EBFE",
+    "active": "#F3ECFE"
+  },
+  "chatColorAvatarTextLavender": {
+    "normal": "#874DD6",
+    "hover": "#8C54D8",
+    "active": "#915BD9"
+  },
+  "chatColorAvatarTextCoral": {
+    "normal": "#CD3D50",
+    "hover": "#CF4557",
+    "active": "#D14D5E"
+  },
+  "chatColorAvatarTextPink": {
     "normal": "#C2345C",
     "hover": "#C43C63",
     "active": "#C74469"
