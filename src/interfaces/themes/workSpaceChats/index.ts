@@ -13,8 +13,7 @@ import type {
 } from '../../namespaces/paradigm/index.ts';
 
 /**
- * Локальная типографика WorkSpaceChats (UI-KIT Chats Web).
- * Источник: Figma UI-KIT-Chats-Web, фрейм Fonts.
+ * Локальная типографика WorkSpaceChats.
  */
 export interface LocalWorkSpaceChatsTypography {
 	/**
@@ -37,8 +36,7 @@ export interface LocalWorkSpaceChatsTypography {
 }
 
 /**
- * Локальные цвета темы WorkSpaceChats (чат-токены из UI-KIT Chats Web).
- * Источник: Figma-переменные коллекции Colors (UI-KIT Chats Web).
+ * Локальные цвета темы WorkSpaceChats с префиксом chatColor.
  */
 export interface LocalWorkSpaceChatsColorsDescriptionStruct {
 	// Text
@@ -46,316 +44,417 @@ export interface LocalWorkSpaceChatsColorsDescriptionStruct {
 	 * @desc Цвет для системных сообщений в чате
 	 * @tags color, text, alpha
 	 */
-	colorTextMediumAlpha: ColorDescription;
+	chatColorTextMediumAlpha: ColorDescription;
 
 	// Icon
 	/**
 	 * @desc Цвет для замьюченных уведомлений в рисентах
 	 * @tags color, icon, alpha
 	 */
-	colorIconNotificationNeutralAlpha: ColorDescription;
+	chatColorIconNotificationNeutralAlpha: ColorDescription;
 
 	/**
 	 * @desc Цвет для акцентного уведомления о реакции в рисентах
 	 * @tags color, icon
 	 */
-	colorIconNotificationRed: ColorDescription;
+	chatColorIconNotificationRed: ColorDescription;
 
 	/**
 	 * @desc Цвет для акцентных уведомлений в рисентах
 	 * @tags color, icon
 	 */
-	colorIconNotificationAccent: ColorDescription;
+	chatColorIconNotificationAccent: ColorDescription;
 
 	// Bubble
 	/**
 	 * @desc Акцентный фон пузыря сообщения
 	 * @tags color, bubble, background
 	 */
-	colorBubbleBackgroundAccent: ColorDescription;
+	chatColorBubbleBackgroundAccent: ColorDescription;
 
 	/**
 	 * @desc Нейтральный фон пузыря сообщения
 	 * @tags color, bubble, background
 	 */
-	colorBubbleBackgroundNeutral: ColorDescription;
+	chatColorBubbleBackgroundNeutral: ColorDescription;
 
 	/**
 	 * @desc Акцентная подсветка пузыря сообщения
 	 * @tags color, bubble, background, alpha
 	 */
-	colorBubbleHighlightAccentAlpha: ColorDescription;
+	chatColorBubbleHighlightAccentAlpha: ColorDescription;
 
 	/**
 	 * @desc Тематическая акцентная подсветка пузыря сообщения
 	 * @tags color, bubble, background, alpha
 	 */
-	colorBubbleHighlightAccentThemedAlpha: ColorDescription;
+	chatColorBubbleHighlightAccentThemedAlpha: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — красный
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextRed: ColorDescription;
+	chatColorBubbleTextRed: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — оранжевый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextOrange: ColorDescription;
+	chatColorBubbleTextOrange: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — персиковый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextPeach: ColorDescription;
+	chatColorBubbleTextPeach: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — жёлтый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextYellow: ColorDescription;
+	chatColorBubbleTextYellow: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — лаймовый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextLime: ColorDescription;
+	chatColorBubbleTextLime: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — зелёный
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextGreen: ColorDescription;
+	chatColorBubbleTextGreen: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — cyan
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextCyan: ColorDescription;
+	chatColorBubbleTextCyan: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — мятный
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextMint: ColorDescription;
+	chatColorBubbleTextMint: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — салатовый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextSeagreen: ColorDescription;
+	chatColorBubbleTextSeagreen: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — небесный
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextSky: ColorDescription;
+	chatColorBubbleTextSky: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — синий
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextBlue: ColorDescription;
+	chatColorBubbleTextBlue: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — индиго
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextIndigo: ColorDescription;
+	chatColorBubbleTextIndigo: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — фиолетовый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextViolet: ColorDescription;
+	chatColorBubbleTextViolet: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — лавандовый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextLavender: ColorDescription;
+	chatColorBubbleTextLavender: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — коралловый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextCoral: ColorDescription;
+	chatColorBubbleTextCoral: ColorDescription;
 
 	/**
 	 * @desc Цвет текста в пузыре — розовый
 	 * @tags color, bubble, text
 	 */
-	colorBubbleTextPink: ColorDescription;
+	chatColorBubbleTextPink: ColorDescription;
 
 	// Other
 	/**
 	 * @desc Третичный полупрозрачный фон чатов
 	 * @tags color, other, background, alpha
 	 */
-	colorOtherTertiaryAlpha: ColorDescription;
+	chatColorOtherTertiaryAlpha: ColorDescription;
 
 	/**
 	 * @desc Фон pull-to-refresh с акцентом
 	 * @tags color, other, alpha
 	 */
-	colorOtherPullBackgroundAccentAlpha: ColorDescription;
+	chatColorOtherPullBackgroundAccentAlpha: ColorDescription;
 
 	/**
 	 * @desc Прогресс pull-to-refresh с акцентом
 	 * @tags color, other, alpha
 	 */
-	colorOtherPullProgressAccentAlpha: ColorDescription;
+	chatColorOtherPullProgressAccentAlpha: ColorDescription;
 
 	/**
 	 * @desc Фоновый размытый слой
 	 * @tags color, other, background, alpha
 	 */
-	colorOtherBackgroundBlurAlpha: ColorDescription;
+	chatColorOtherBackgroundBlurAlpha: ColorDescription;
 
 	/**
 	 * @desc Фон медиа в пузыре сообщения
 	 * @tags color, other, background, alpha
 	 */
-	colorOtherBackgroundMediaAlpha: ColorDescription;
+	chatColorOtherBackgroundMediaAlpha: ColorDescription;
 
 	/**
 	 * @desc Цвет подсветки
 	 * @tags color, other, background
 	 */
-	colorOtherHighlight: ColorDescription;
+	chatColorOtherHighlight: ColorDescription;
 
 	/**
 	 * @desc Фон веток обсуждения
 	 * @tags color, other, background, alpha
 	 */
-	colorOtherThreadsBackgroundAlpha: ColorDescription;
+	chatColorOtherThreadsBackgroundAlpha: ColorDescription;
 
 	/**
 	 * @desc Затемнение фона в просмотрщике медиа
 	 * @tags color, other, overlay, alpha
 	 */
-	colorOtherViewerOverlay: ColorDescription;
+	chatColorViewerOverlay: ColorDescription;
 
 	/**
 	 * @desc Затемнение поверх медиа
 	 * @tags color, other, overlay, alpha
 	 */
-	colorMediaOverlay: ColorDescription;
+	chatColorMediaOverlay: ColorDescription;
 
 	// States
 	/**
-	 * @desc Прозрачный фон пузыря — Hover
+	 * @desc Прозрачный фон пузыря с состояниями Hover и Active
 	 * @tags color, bubble, alpha
 	 */
-	colorBubbleTransparentHover: ColorDescription;
-
-	/**
-	 * @desc Прозрачный фон пузыря — Active
-	 * @tags color, bubble, alpha
-	 */
-	colorBubbleTransparentActive: ColorDescription;
+	chatColorBubbleTransparent: ColorDescription;
 
 	// Avatar
 	/**
 	 * @desc Цвет текста аватара — красный
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextRed: ColorDescription;
+	chatColorAvatarTextRed: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — оранжевый
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextOrange: ColorDescription;
+	chatColorAvatarTextOrange: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — персиковый
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextPeach: ColorDescription;
+	chatColorAvatarTextPeach: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — жёлтый
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextYellow: ColorDescription;
+	chatColorAvatarTextYellow: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — лаймовый
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextLime: ColorDescription;
+	chatColorAvatarTextLime: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — зелёный
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextGreen: ColorDescription;
+	chatColorAvatarTextGreen: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — циановый
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextCyan: ColorDescription;
+	chatColorAvatarTextCyan: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — мятный
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextMint: ColorDescription;
+	chatColorAvatarTextMint: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — цвет морской волны
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextSeagreen: ColorDescription;
+	chatColorAvatarTextSeagreen: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — небесный
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextSky: ColorDescription;
+	chatColorAvatarTextSky: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — синий
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextBlue: ColorDescription;
+	chatColorAvatarTextBlue: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — индиго
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextIndigo: ColorDescription;
+	chatColorAvatarTextIndigo: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — фиолетовый
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextViolet: ColorDescription;
+	chatColorAvatarTextViolet: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — лавандовый
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextLavender: ColorDescription;
+	chatColorAvatarTextLavender: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — коралловый
 	 * @tags color, avatar, text
 	 */
-	colorAvatarTextCoral: ColorDescription;
+	chatColorAvatarTextCoral: ColorDescription;
 
 	/**
 	 * @desc Цвет текста аватара — розовый
 	 * @tags color, avatar, text
 	 */
+	chatColorAvatarTextPink: ColorDescription;
+}
+
+/** Устаревшие имена для совместимости. Используйте токены с префиксом chat. */
+export interface LegacyWorkSpaceChatsColorsDescriptionStruct {
+	/** @deprecated Use chatColorTextMediumAlpha. */
+	colorTextMediumAlpha: ColorDescription;
+	/** @deprecated Use chatColorIconNotificationNeutralAlpha. */
+	colorIconNotificationNeutralAlpha: ColorDescription;
+	/** @deprecated Use chatColorIconNotificationRed. */
+	colorIconNotificationRed: ColorDescription;
+	/** @deprecated Use chatColorIconNotificationAccent. */
+	colorIconNotificationAccent: ColorDescription;
+	/** @deprecated Use chatColorBubbleBackgroundAccent. */
+	colorBubbleBackgroundAccent: ColorDescription;
+	/** @deprecated Use chatColorBubbleBackgroundNeutral. */
+	colorBubbleBackgroundNeutral: ColorDescription;
+	/** @deprecated Use chatColorBubbleHighlightAccentAlpha. */
+	colorBubbleHighlightAccentAlpha: ColorDescription;
+	/** @deprecated Use chatColorBubbleHighlightAccentThemedAlpha. */
+	colorBubbleHighlightAccentThemedAlpha: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextRed. */
+	colorBubbleTextRed: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextOrange. */
+	colorBubbleTextOrange: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextPeach. */
+	colorBubbleTextPeach: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextYellow. */
+	colorBubbleTextYellow: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextLime. */
+	colorBubbleTextLime: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextGreen. */
+	colorBubbleTextGreen: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextCyan. */
+	colorBubbleTextCyan: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextMint. */
+	colorBubbleTextMint: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextSeagreen. */
+	colorBubbleTextSeagreen: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextSky. */
+	colorBubbleTextSky: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextBlue. */
+	colorBubbleTextBlue: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextIndigo. */
+	colorBubbleTextIndigo: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextViolet. */
+	colorBubbleTextViolet: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextLavender. */
+	colorBubbleTextLavender: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextCoral. */
+	colorBubbleTextCoral: ColorDescription;
+	/** @deprecated Use chatColorBubbleTextPink. */
+	colorBubbleTextPink: ColorDescription;
+	/** @deprecated Use chatColorOtherTertiaryAlpha. */
+	colorOtherTertiaryAlpha: ColorDescription;
+	/** @deprecated Use chatColorOtherPullBackgroundAccentAlpha. */
+	colorOtherPullBackgroundAccentAlpha: ColorDescription;
+	/** @deprecated Use chatColorOtherPullProgressAccentAlpha. */
+	colorOtherPullProgressAccentAlpha: ColorDescription;
+	/** @deprecated Use chatColorOtherBackgroundBlurAlpha. */
+	colorOtherBackgroundBlurAlpha: ColorDescription;
+	/** @deprecated Use chatColorOtherBackgroundMediaAlpha. */
+	colorOtherBackgroundMediaAlpha: ColorDescription;
+	/** @deprecated Use chatColorOtherHighlight. */
+	colorOtherHighlight: ColorDescription;
+	/** @deprecated Use chatColorOtherThreadsBackgroundAlpha. */
+	colorOtherThreadsBackgroundAlpha: ColorDescription;
+	/** @deprecated Use chatColorViewerOverlay. */
+	colorOtherViewerOverlay: ColorDescription;
+	/** @deprecated Use chatColorMediaOverlay. */
+	colorMediaOverlay: ColorDescription;
+	/** @deprecated Use chatColorBubbleTransparent.hover. */
+	colorBubbleTransparentHover: ColorDescription;
+	/** @deprecated Use chatColorBubbleTransparent.active. */
+	colorBubbleTransparentActive: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextRed. */
+	colorAvatarTextRed: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextOrange. */
+	colorAvatarTextOrange: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextPeach. */
+	colorAvatarTextPeach: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextYellow. */
+	colorAvatarTextYellow: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextLime. */
+	colorAvatarTextLime: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextGreen. */
+	colorAvatarTextGreen: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextCyan. */
+	colorAvatarTextCyan: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextMint. */
+	colorAvatarTextMint: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextSeagreen. */
+	colorAvatarTextSeagreen: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextSky. */
+	colorAvatarTextSky: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextBlue. */
+	colorAvatarTextBlue: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextIndigo. */
+	colorAvatarTextIndigo: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextViolet. */
+	colorAvatarTextViolet: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextLavender. */
+	colorAvatarTextLavender: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextCoral. */
+	colorAvatarTextCoral: ColorDescription;
+	/** @deprecated Use chatColorAvatarTextPink. */
 	colorAvatarTextPink: ColorDescription;
 }
 
 type WorkSpaceChatsLocalColors = {
-	[key in keyof LocalWorkSpaceChatsColorsDescriptionStruct]: ColorWithStates;
+	[key in keyof (LocalWorkSpaceChatsColorsDescriptionStruct &
+		LegacyWorkSpaceChatsColorsDescriptionStruct)]: ColorWithStates;
 };
 
 export interface ThemeWorkSpaceChats
@@ -368,7 +467,8 @@ export interface ThemeWorkSpaceChatsDescription
 		LocalWorkSpaceChatsTypography {
 	colors: LocalParadigmColorsDescriptionStruct &
 		ColorsDescriptionStruct &
-		LocalWorkSpaceChatsColorsDescriptionStruct;
+		LocalWorkSpaceChatsColorsDescriptionStruct &
+		LegacyWorkSpaceChatsColorsDescriptionStruct;
 }
 
 export interface ThemeWorkSpaceChatsCssVars
