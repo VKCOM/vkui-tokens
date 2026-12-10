@@ -36,7 +36,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "@rspack/cli": "^2.3.4",
-    "@rspack/core": "^2.3.4",
+    "@rspack/core": "^2.3.6",
     "@svgr/webpack": "^8.1.0",
     "@swc/cli": "^0.8.2",
     "@swc/core": "^1.16.30",
