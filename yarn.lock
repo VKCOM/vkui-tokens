@@ -2608,15 +2608,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vkontakte/icons@npm:^3.82.0":
-  version: 3.82.0
-  resolution: "@vkontakte/icons@npm:3.82.0"
+"@vkontakte/icons@npm:^3.83.0":
+  version: 3.83.0
+  resolution: "@vkontakte/icons@npm:3.83.0"
   dependencies:
     "@swc/helpers": "npm:^0.5.24"
     "@vkontakte/icons-sprite": "npm:^3.3.0"
   peerDependencies:
     react: ^18 || ^19
-  checksum: 10c0/55bba9d5ac9a6e186f3d76ff63210773f8a2620911001850b37ca8a15d7e78afd2135d649e78861a2dd550bac43b0f87540e80b636768dbc6f829a2a8b696b88
+  checksum: 10c0/2550dc58cf774ecaefb83f1bd46384b813a06d160e52c6b2cf72ef7ef06d0a89ee9780641a2862542737e6a214d37051dc3ba7a15bbc7d83cc3c332f4899bfc8
   languageName: node
   linkType: hard
 
@@ -2670,7 +2670,7 @@ __metadata:
     "@types/react": "npm:^19.3.3"
     "@types/react-dom": "npm:^19.3.0"
     "@vkontakte/appearance": "https://github.com/VKCOM/Appearance#v10.2.0"
-    "@vkontakte/icons": "npm:^3.82.0"
+    "@vkontakte/icons": "npm:^3.83.0"
     "@vkontakte/vkjs": "npm:^2.0.2"
     "@vkontakte/vkui": "npm:^8.5.2"
     clsx: "npm:^2.1.1"
