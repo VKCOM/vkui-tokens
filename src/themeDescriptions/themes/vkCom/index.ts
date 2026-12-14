@@ -115,17 +115,6 @@ const vkComColors = (theme: typeof vkcomLight) => ({
 	// colorAccentSecondary: '#3F8AE0',
 
 	// Other
-
-	// colorOverlayPrimary: resolveColor(theme.colors.primary_overlay_badge),
-	colorOverlaySecondary: 'rgba(44, 45, 46, 0.5)',
-	// colorAvatarOverlay: 'rgba(0, 0, 0, 0.6)',
-	// colorAvatarOverlayInverseAlpha: 'rgba(255, 255, 255, 0.85)',
-	// colorImagePlaceholder: resolveColor(
-	// 	theme.colors.placeholder_icon_background,
-	// ),
-	// colorImagePlaceholderAlpha: resolveColor(
-	// 	theme.colors.placeholder_icon_background_opaque,
-	// ),
 	colorSkeletonFrom: resolveColor(theme.colors.skeleton_foreground_from),
 	colorSkeletonTo: resolveColor(theme.colors.skeleton_foreground_to),
 	colorWriteBarIcon: resolveColor(theme.colors.writebar_icon),
@@ -381,7 +370,6 @@ const vkComDarkColor: ColorsDescription = {
 		colorAccentPink: '#F899FF',
 
 		// Other
-		colorOverlaySecondary: 'rgba(55, 56, 57, 0.5)',
 		colorButtonText: '#E1E3E6',
 		colorButtonIcon: '#E1E3E6',
 		colorButtonStroke: '#E1E3E6',
