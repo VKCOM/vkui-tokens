@@ -232,11 +232,7 @@ export const colorFromFigma = (colorsScheme: 'light' | 'dark'): ColorsDescriptio
 
 			// Other
 			colorOverlayPrimary: other.overlay_primary,
-			colorOverlaySecondary: {
-				normal: 'rgba(0, 0, 0, 0.27)',
-				hover: 'rgba(0, 0, 0, 0.31)',
-				active: 'rgba(0, 0, 0, 0.35)',
-			},
+			colorOverlaySecondary: other.overlay_secondary,
 			colorAvatarOverlay: other.avatar_overlay_alpha,
 			colorAvatarOverlayInverseAlpha: other.avatar_overlay_inverse_alpha,
 			colorActionSheetText: other.action_sheet_text,
@@ -306,11 +302,11 @@ export const darkGradient: Gradients = {
 };
 
 export const darkElevation: Elevation = {
-	elevation1: '0px 0px 2px 0px rgba(0, 0, 0, 0.10), 0px 2px 2px 0px rgba(0, 0, 0, 0.20)',
-	elevation1InvertY: '0px 0px 2px 0px rgba(0, 0, 0, 0.10), 0px -2px 2px 0px rgba(0, 0, 0, 0.20)',
-	elevation2: '0px 4px 8px 0px rgba(0, 0, 0, 0.15), 0px 0px 4px 0px rgba(0, 0, 0, 0.20)',
-	elevation3: '0px 0px 2px 0px rgba(0, 0, 0, 0.30), 0px 4px 16px 0px rgba(0, 0, 0, 0.30)',
-	elevation4: '0px 0px 8px 0px rgba(0, 0, 0, 0.10), 0px 16px 16px 0px rgba(0, 0, 0, 0.20)',
+	elevation1: '0px 0px 2px rgba(0, 0, 0, 0.10), 0px 2px 2px rgba(0, 0, 0, 0.20)',
+	elevation1InvertY: '0px 0px 2px rgba(0, 0, 0, 0.10), 0px -2px 2px rgba(0, 0, 0, 0.20)',
+	elevation2: '0px 4px 8px rgba(0, 0, 0, 0.15), 0px 0px 4px rgba(0, 0, 0, 0.20)',
+	elevation3: '0px 0px 2px rgba(0, 0, 0, 0.30), 0px 4px 16px rgba(0, 0, 0, 0.30)',
+	elevation4: '0px 0px 8px rgba(0, 0, 0, 0.10), 0px 16px 16px rgba(0, 0, 0, 0.20)',
 };
 
 export const effects: Effects = {
