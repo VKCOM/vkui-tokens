@@ -1836,9 +1836,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/cli@npm:^2.3.6":
-  version: 2.3.6
-  resolution: "@rspack/cli@npm:2.3.6"
+"@rspack/cli@npm:^2.3.7":
+  version: 2.3.7
+  resolution: "@rspack/cli@npm:2.3.7"
   peerDependencies:
     "@rspack/core": ^2.3.0-0
     "@rspack/dev-server": ^2.0.0-0
@@ -1847,7 +1847,7 @@ __metadata:
       optional: true
   bin:
     rspack: ./bin/rspack.js
-  checksum: 10c0/b16d9397e51de9e6a96cd0dd7045ff8131d7cd465f197e385c7597d0faeae4a79c4141797923967a18ccaa2d3fe85a5f07de3989c4bab468cf0bcc80beb247a8
+  checksum: 10c0/3dfe423853fa65b7c69ba071f8fe14380b811d3bbb8d318beda485ae639c5b65eacf566ed98ace1283837e39b9c1843407e6ecd57c13da07e94927844010ed5c
   languageName: node
   linkType: hard
 
@@ -2655,7 +2655,7 @@ __metadata:
   resolution: "@vkontakte/vkui-tokens@workspace:."
   dependencies:
     "@biomejs/biome": "npm:2.6.11"
-    "@rspack/cli": "npm:^2.3.6"
+    "@rspack/cli": "npm:^2.3.7"
     "@rspack/core": "npm:^2.3.7"
     "@svgr/webpack": "npm:^8.1.0"
     "@swc/cli": "npm:^0.8.2"
