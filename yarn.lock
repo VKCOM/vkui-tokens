@@ -2672,7 +2672,7 @@ __metadata:
     "@vkontakte/appearance": "https://github.com/VKCOM/Appearance#v10.2.0"
     "@vkontakte/icons": "npm:^3.83.0"
     "@vkontakte/vkjs": "npm:^2.0.2"
-    "@vkontakte/vkui": "npm:^8.5.2"
+    "@vkontakte/vkui": "npm:^8.5.3"
     clsx: "npm:^2.1.1"
     color: "npm:^5.0.3"
     common-tags: "npm:^1.8.2"
@@ -2695,9 +2695,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@vkontakte/vkui@npm:^8.5.2":
-  version: 8.5.2
-  resolution: "@vkontakte/vkui@npm:8.5.2"
+"@vkontakte/vkui@npm:^8.5.3":
+  version: 8.5.3
+  resolution: "@vkontakte/vkui@npm:8.5.3"
   dependencies:
     "@swc/helpers": "npm:^0.5.24"
     "@vkontakte/icons": "npm:^3.79.0"
@@ -2707,7 +2707,7 @@ __metadata:
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
     react-dom: ^18.2.0 || ^19.0.0
-  checksum: 10c0/02eb9aabe4170b8fafb4b3d6350422d55d8bfa1a493b62da7d739999d67be30b7871c58bc9b3508ae1843975b6c8f87917999535bb087540b55ca14f681501a5
+  checksum: 10c0/86320739d851bc1ab7dd66b681f4943635c48ba1d9b1c46375136506e8236712aab472928d8c85e5dec5da4b6aee808962c7dd2967671578c73a2f52a6f5b9ce
   languageName: node
   linkType: hard
 
