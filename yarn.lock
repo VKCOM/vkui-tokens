@@ -2232,12 +2232,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@swc/plugin-transform-imports@npm:^18.0.4":
-  version: 18.0.4
-  resolution: "@swc/plugin-transform-imports@npm:18.0.4"
+"@swc/plugin-transform-imports@npm:^18.0.7":
+  version: 18.0.7
+  resolution: "@swc/plugin-transform-imports@npm:18.0.7"
   dependencies:
     "@swc/counter": "npm:^0.1.3"
-  checksum: 10c0/eb3c0a6407c6d3b097592257ee94088379ac2450257b3e1eeede781bc5fd21737e0055fa2248ca98dc45fcdb6c9fa5b7340437a15b41278d4afd9b10e44f7421
+  checksum: 10c0/272eb49d6671b97bf1491b0f202ef8ca0e47e8559e7c2865f5e7c3d5aba37eb2767e6de0dbcbf0c9c03274ddbe3805c6ace01f7d28f18c696afcfaa144111a10
   languageName: node
   linkType: hard
 
@@ -2661,7 +2661,7 @@ __metadata:
     "@swc/cli": "npm:^0.8.2"
     "@swc/core": "npm:^1.16.30"
     "@swc/helpers": "npm:^0.5.24"
-    "@swc/plugin-transform-imports": "npm:^18.0.4"
+    "@swc/plugin-transform-imports": "npm:^18.0.7"
     "@types/color": "npm:^4.2.1"
     "@types/common-tags": "npm:^1.8.4"
     "@types/fs-extra": "npm:^11.0.4"
