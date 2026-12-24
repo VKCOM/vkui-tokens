@@ -2686,7 +2686,7 @@ __metadata:
     css.escape: "npm:^1.5.1"
     csstype: "npm:^3.2.4"
     fs-extra: "npm:^11.4.1"
-    highlight.js: "npm:^11.12.0"
+    highlight.js: "npm:^11.13.0"
     html-loader: "npm:^5.1.0"
     husky: "npm:^9.1.7"
     lint-staged: "npm:^17.7.1"
@@ -3784,10 +3784,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"highlight.js@npm:^11.12.0":
-  version: 11.12.0
-  resolution: "highlight.js@npm:11.12.0"
-  checksum: 10c0/c62ebfad125b541790412374a15ae1ca15a45fdfac0fae2b5c96b6a10dc8d5d15380adf748584fb08cfeb4db2b3a749a170e2afd0b640e9fad86445b1c435777
+"highlight.js@npm:^11.13.0":
+  version: 11.13.0
+  resolution: "highlight.js@npm:11.13.0"
+  checksum: 10c0/ea37bb45b0c1c1b5e70b812e4d25a3b91bb8c629f6ceb30e1b7d0cd3bcafb8b1f2b851710e0c62abafaaeb6d1f639a8bed28fdfed8c473a77d18c3274a3188db
   languageName: node
   linkType: hard
 
