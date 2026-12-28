@@ -2581,17 +2581,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vkontakte/icons-sprite@npm:^3.2.2":
-  version: 3.2.2
-  resolution: "@vkontakte/icons-sprite@npm:3.2.2"
-  dependencies:
-    "@swc/helpers": "npm:^0.5.23"
-  peerDependencies:
-    react: ^18 || ^19
-  checksum: 10c0/b0fe65a9b4911f261b49cac77c4570a6cf30a0c86eb0d9d068a59e574feaa4ea782f1552a412c41995a47a2cdf8504616ba6f2b0102ce941b25018568b20182a
-  languageName: node
-  linkType: hard
-
 "@vkontakte/icons-sprite@npm:^3.3.0":
   version: 3.3.0
   resolution: "@vkontakte/icons-sprite@npm:3.3.0"
@@ -2603,19 +2592,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vkontakte/icons@npm:^3.79.0":
-  version: 3.80.0
-  resolution: "@vkontakte/icons@npm:3.80.0"
-  dependencies:
-    "@swc/helpers": "npm:^0.5.23"
-    "@vkontakte/icons-sprite": "npm:^3.2.2"
-  peerDependencies:
-    react: ^18 || ^19
-  checksum: 10c0/bd2f911241d4b61e36bfcb6ac65de5cfe5529a7db8df723d55261eae8cf72afb1c44a809902dcd1c4176ed6e8552be72146b911a4adafc0c5fff1c6d8695e22d
-  languageName: node
-  linkType: hard
-
-"@vkontakte/icons@npm:^3.85.0":
+"@vkontakte/icons@npm:^3.84.0, @vkontakte/icons@npm:^3.85.0":
   version: 3.85.0
   resolution: "@vkontakte/icons@npm:3.85.0"
   dependencies:
@@ -2634,13 +2611,6 @@ __metadata:
     "@swc/helpers": "npm:^0.5.0"
     clsx: "npm:^2.1.1"
   checksum: 10c0/2699064e3c07b2bf7d794072a9cf5f876377e00a01f146cc3c6d99e7b19db2c0ae6f83ae2f5cf3934eec151e3e9f5ccc04c232b4cbbae4f8a3dea8a5aa5c0132
-  languageName: node
-  linkType: hard
-
-"@vkontakte/vkui-date-fns-tz@npm:^0.0.6":
-  version: 0.0.6
-  resolution: "@vkontakte/vkui-date-fns-tz@npm:0.0.6"
-  checksum: 10c0/420f72dc01e2fdbd1be748539096ebba44168fd72225a3d56477852750ab992ae770165be6ab466f2f0c619a86dd3fe8d1b0c40512232ce4c9d500665baf499c
   languageName: node
   linkType: hard
 
@@ -2679,7 +2649,7 @@ __metadata:
     "@vkontakte/appearance": "https://github.com/VKCOM/Appearance#v10.2.0"
     "@vkontakte/icons": "npm:^3.85.0"
     "@vkontakte/vkjs": "npm:^2.0.2"
-    "@vkontakte/vkui": "npm:^8.5.3"
+    "@vkontakte/vkui": "npm:^8.6.0"
     clsx: "npm:^2.1.1"
     color: "npm:^5.0.3"
     common-tags: "npm:^1.8.2"
@@ -2702,19 +2672,18 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@vkontakte/vkui@npm:^8.5.3":
-  version: 8.5.3
-  resolution: "@vkontakte/vkui@npm:8.5.3"
+"@vkontakte/vkui@npm:^8.6.0":
+  version: 8.6.0
+  resolution: "@vkontakte/vkui@npm:8.6.0"
   dependencies:
     "@swc/helpers": "npm:^0.5.24"
-    "@vkontakte/icons": "npm:^3.79.0"
+    "@vkontakte/icons": "npm:^3.84.0"
     "@vkontakte/vkjs": "npm:^2.0.2"
-    "@vkontakte/vkui-date-fns-tz": "npm:^0.0.6"
     "@vkontakte/vkui-floating-ui": "npm:^0.2.8"
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
     react-dom: ^18.2.0 || ^19.0.0
-  checksum: 10c0/86320739d851bc1ab7dd66b681f4943635c48ba1d9b1c46375136506e8236712aab472928d8c85e5dec5da4b6aee808962c7dd2967671578c73a2f52a6f5b9ce
+  checksum: 10c0/94c5080f2a0fe1d290a79e1fdb1c09c2109c25c23713d483710a9ed8e462f81f4e4e98f2a5149d6157487d9b0b6d903efbe565f3aec180353da6d7c602f93564
   languageName: node
   linkType: hard
 
